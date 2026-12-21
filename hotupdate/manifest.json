@@ -1,37 +1,38 @@
 {
-  "apkVersion": 47,
-  "apkVersionName": "2.4.21",
-  "versionCode": 47,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v47.apk",
-  "apkSha256": "163f6e0d968f53c23af52aa4e34cfb831e8ea88e1c57d813e46cf4587b007ea4",
+  "apkVersion": 58,
+  "apkVersionName": "2.5.8",
+  "versionCode": 58,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v58.apk",
+  "apkSha256": "d3ea53d882dc4e44901af8ae11756c0990aa4c59e32b7f85cd6c29213079d7eb",
   "apkSize": 20791867,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v47/part-0.b64",
-      "sha256": "8d37c8abf22648e045f79024fe9c826939ba4681405a89058614c76fdd616c52",
+      "path": "hotupdate/apk/v58/part-0.b64",
+      "sha256": "7534151e5135538e5016075f59b78919f6e640f5f4495a3a7e7c41eef05992c2",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v47/part-1.b64",
+      "path": "hotupdate/apk/v58/part-1.b64",
       "sha256": "514dc767c89d3d16bb55067c66fe5e3a09668abb59b98521f3a155340c09797e",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v47/part-2.b64",
+      "path": "hotupdate/apk/v58/part-2.b64",
       "sha256": "609bbe0f24d90ab9e50c209f35b891d4dd749e79af381a2a8f51d47527ef081b",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v47/part-3.b64",
+      "path": "hotupdate/apk/v58/part-3.b64",
       "sha256": "0eac33717612868c894379ea79a9799bd66b4e4aaa3f32eeef6c87d3437dc5cb",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v47/part-4.b64",
-      "sha256": "73e548364b70eeca756c5ac1daef9a84e079033b2fd16772094f60128568cf2c",
+      "path": "hotupdate/apk/v58/part-4.b64",
+      "sha256": "5df01eca0f0b50935aa6ef7858a30a9e5fa1b29991e48774211b7ad258e8b1eb",
       "size": 4014651
     }
   ],
+  "notes": "2.5.8：取消黑色顶栏，输入时底部页签不上移，修复检查更新HTTP 403（多源manifest）",
   "animVersion": 40,
   "animAssets": [
     {
@@ -52,6 +53,5 @@
       "sha256": "6b314e9b2c2383bd09861220b35734629dabe03c4982f7f492a0690b613d6407",
       "size": 583394
     }
-  ],
-  "notes": "取消顶部黑色标题栏/状态栏改奶油色；输入时底部页签不随键盘上移（键盘弹出时隐藏，收起恢复）"
+  ]
 }
