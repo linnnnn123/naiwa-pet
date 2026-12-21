@@ -1,46 +1,51 @@
 {
-  "apkVersion": 36,
-  "apkVersionName": "2.4.10",
-  "versionCode": 36,
+  "apkVersion": 37,
+  "apkVersionName": "2.4.11",
+  "versionCode": 37,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "920c88056a33a9bf187a70ea3e7dc7459ea02c81da366be5937fbe49ff349d41",
-  "apkSize": 16257445,
+  "apkSha256": "0bdf437a35ac0ab8999134f4a56047e2f0e70c62042e9304f2c817d99863a2b3",
+  "apkSize": 19984805,
   "apkParts": [
     {
       "path": "hotupdate/apk/part-0.b64",
-      "sha256": "cedd6d714099694798cacdf372430a95a85e7a5c544a4d8ab17607c475c24a94",
+      "sha256": "a5a495d8c9920d01d5dc0c875f640e52d0085be889fe32d1653547d2af1e9bd8",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-1.b64",
-      "sha256": "8e9b62a24faf25aa2316bac447882f0302d6e8f30e4381978a19f513b870e8bb",
+      "sha256": "6d59d7b1d24c14393e2d70e22d837f45b3469e3035712d65bd3e1a4d37cf3773",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-2.b64",
-      "sha256": "8d46884dca76dab57ce85867594c698934335715b22b550cb890b5e6900cbb20",
+      "sha256": "252731bc22a0ba2d9abc0337b37a6d0a113c1bac30f20f541a7edfd7a830ed24",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-3.b64",
-      "sha256": "76859bc01630ee757a9e6e34b59737852a6b5d3f758206644bd72be73b8d4707",
-      "size": 3674533
+      "sha256": "c084e1c36dff4ec6d06e79cda6f2f73bc3d9d7433e5393a85b744be3d472701e",
+      "size": 4194304
+    },
+    {
+      "path": "hotupdate/apk/part-4.b64",
+      "sha256": "3e4a82d9d92e2ce6571c1b39c9f86211fbd0e22e1abd2d491fb2427313ab7672",
+      "size": 3207589
     }
   ],
-  "animVersion": 33,
+  "animVersion": 37,
   "animAssets": [
     {
       "name": "eat.webp",
       "path": "hotupdate/assets/eat.webp.b64",
-      "sha256": "a1893ccf3201756b325c408abd0cd6d88e8f909fd06f1a034cdb7511631ca5ee",
-      "size": 408328
+      "sha256": "3c19083c9578dc6700c02e216c197fa7851eb20487c1182d9999ba31014aa5fb",
+      "size": 498134
     },
     {
       "name": "think.webp",
       "path": "hotupdate/assets/think.webp.b64",
-      "sha256": "011b2782ba5c13c50f3a0bb15c9c02c4a7c63a58dfe372094810d632504bfb03",
-      "size": 360050
+      "sha256": "0bc50afa1243fe5b7bfd48baaf348ee1c01f04dbf29b0cd0dbcc2dce82221462",
+      "size": 475116
     }
   ],
-  "notes": "悬浮窗三击进入交互列表，交互列表可选固定位置/取消固定（固定后不拖动不巡逻位移不掉落，持久保存）；含2.4.9抓边露胸口以上"
+  "notes": "动画大小统一：偏小动作放大到统一主体大小（挥手/聊天/跳舞/走跑/躺卧等），偏大微缩；跳跃/伸懒腰/打哈欠/躺卧等该变的保留帧间变化，不该变的逐帧平滑归一；下屏幕边界放置全身露出不隐藏，脚底贴底边；含三击交互列表与固定位置"
 }
