@@ -1,36 +1,41 @@
 {
-  "apkVersion": 28,
-  "apkVersionName": "2.4.2",
-  "versionCode": 28,
+  "apkVersion": 29,
+  "apkVersionName": "2.4.3",
+  "versionCode": 29,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "6939c09f609b57210a8814980627a079a0b1d3ab7de193a7c6da44c8100441eb",
-  "apkSize": 20177317,
+  "apkSha256": "b7c9bbcac2eb879876558ddf84e45d210de192508fc2111f29c22a99e06fbdf0",
+  "apkSize": 23503269,
   "apkParts": [
     {
       "path": "hotupdate/apk/part-0.b64",
-      "sha256": "d6bc11d98726103b974d7449cbae5bb78ecbe76d35a03a2485112ebb8f71e36a",
+      "sha256": "26aac19a90dceea2e03ef2bfaafad2680616be9cfc9a35fef3b46ae458c81fa1",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-1.b64",
-      "sha256": "c4656ab76364abde5b32d82ad49d19d46b63c8da99af9bb1c2e3fe94f786f8cf",
+      "sha256": "bdce82f34cc7af1f2d6167b7c68947c33bb864615e2f09fbc031756775b711dd",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-2.b64",
-      "sha256": "dc2a658e3c46c30bf6ca4438bf804fcc4c5da3013bfc53259fda25f9ee2565a2",
+      "sha256": "79b77eeee0b35a0281543d01952be33304149b9c9d02dbde469848e4b3970a9c",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-3.b64",
-      "sha256": "16fcc284ca4b2f9f58933835a3263393891e72ae032926886ba063e4712c93ae",
+      "sha256": "2707ca57c3a7b944c9936caa13caf06fd4ec808dce3608244d0e065f6cb16297",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-4.b64",
-      "sha256": "6e89ccb3e75a09750cb0a84c63597de6f286f62f0aaf3ac6e21c89ff56af146b",
-      "size": 3400101
+      "sha256": "c0d9beff89e9d5be45797cd305e730be60aa3468a62016492ea6964db51d8035",
+      "size": 4194304
+    },
+    {
+      "path": "hotupdate/apk/part-5.b64",
+      "sha256": "d45aecda5fb8e0236db2c9debeedf5718ea54fe28c17bbb52d777bebc788a4de",
+      "size": 2531749
     }
   ],
-  "notes": "修复动作幅度大时邻格串入出现双形象：全图连通域只保留主体、去插帧重影"
+  "notes": "反馈系统接入+动作流畅优化：轨迹平滑对齐、单源仿射中间帧无重影"
 }
