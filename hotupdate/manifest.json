@@ -1,34 +1,34 @@
 {
-  "apkVersion": 45,
-  "apkVersionName": "2.4.19",
-  "versionCode": 45,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v45.apk",
-  "apkSha256": "297112c9758aaa3aabfba144fab41244020ad340b899b25b2c978a248a4958d9",
+  "apkVersion": 46,
+  "apkVersionName": "2.4.20",
+  "versionCode": 46,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v46.apk",
+  "apkSha256": "4fbb1aa1032eae8563e23bdf1f05ad958fe6fc243c4664d55bd5983fb225c14f",
   "apkSize": 20791867,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v45/part-0.b64",
-      "sha256": "7f9f117711622a6108b406c6ac838b6c9e5130721925b3bfd904a168993234c3",
+      "path": "hotupdate/apk/v46/part-0.b64",
+      "sha256": "06ec8bbf4c8eafcc0a33aff9b1aa95c3c848a95fa2960d0831d48952d267bc05",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v45/part-1.b64",
-      "sha256": "05dbf0d865834a51b523ce833ec7506b2887dae835cdd99fd982de20b2012690",
+      "path": "hotupdate/apk/v46/part-1.b64",
+      "sha256": "d3043af7ea889e869e076f4fb599394b514d9339eaa7d2e8b780cbb12d5d44ba",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v45/part-2.b64",
-      "sha256": "5bbed9cf9ba139cbc548c81ce7e28be34d9619f862c68c98ad79194bdbcf98e6",
+      "path": "hotupdate/apk/v46/part-2.b64",
+      "sha256": "511ee050404dad0b676e0cda4e5b4c2ba5c9117891c055da857dd9367c06edf6",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v45/part-3.b64",
-      "sha256": "d4d740a645f301e3461589cfd48b8088d5a4449a6862228eaf8eecf6f3e3ecbf",
+      "path": "hotupdate/apk/v46/part-3.b64",
+      "sha256": "b578f0e0638f0ddee62297866faddef1565702223293771376a942837e3e2ef9",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v45/part-4.b64",
-      "sha256": "565fd035d237100484dfe4b057e1e13f48e144223aee563c801bb8edef416048",
+      "path": "hotupdate/apk/v46/part-4.b64",
+      "sha256": "844dd0aaae80f85cd2a8de193068467b152ce2a7860081932f33981bb77eea93",
       "size": 4014651
     }
   ],
@@ -53,5 +53,5 @@
       "size": 583394
     }
   ],
-  "notes": "Agent页：右上角设置按钮添加/删除Agent，左侧头像列点头像切换AI（DeepSeek/OpenAI/通义/Claude/Kimi/智谱/豆包/Gemini/自定义），每个Agent独立加密Key"
+  "notes": "Agent页中间对话区：回复气泡+输入框与发送同行（键盘发送键直发），配置收在下方"
 }
