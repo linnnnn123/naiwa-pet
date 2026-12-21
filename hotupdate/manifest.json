@@ -1,38 +1,38 @@
 {
-  "apkVersion": 59,
-  "apkVersionName": "2.5.9",
-  "versionCode": 59,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v59.apk",
-  "apkSha256": "059e0ea43f2f86755ef7bd477f6faf2f81d4080111407e23c96ab2838e20ee08",
-  "apkSize": 20795963,
+  "apkVersion": 60,
+  "apkVersionName": "2.5.10",
+  "versionCode": 60,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v60.apk",
+  "apkSha256": "df341992ed2ef73b752793fa28baecfad7ad04b54370ce2932d326850185d2b3",
+  "apkSize": 20923082,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v59/part-0.b64",
-      "sha256": "a81f4e60c8f86d3fded8ea4d8a0488784b2bba704027d0045987784f7f6c37ae",
+      "path": "hotupdate/apk/v60/part-0.b64",
+      "sha256": "45188457647f18db198c20cc574038409d9fe5928798a74f88cafc495bcd2de9",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v59/part-1.b64",
-      "sha256": "c436d16bdbaa359da33fec0a20644042e084e66bcf910af47d965fdfbb7c2764",
+      "path": "hotupdate/apk/v60/part-1.b64",
+      "sha256": "1a8fd5ed689f2099761c418f1552f1473b041037cb5ec1aaf47c64d5a48c3a60",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v59/part-2.b64",
-      "sha256": "3c114eef335fe2e3fd655dfdbe24cf04c3119736052c8d73f871f0a386953967",
+      "path": "hotupdate/apk/v60/part-2.b64",
+      "sha256": "82e51b555c6c24d673b7c23ff322397fc1579c8a3550f2e76b4691da41b06719",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v59/part-3.b64",
-      "sha256": "01d6f014dacdc0eb130f7d23dcf928c9d2dc91a77f1a3428d8ad2d01515420f1",
+      "path": "hotupdate/apk/v60/part-3.b64",
+      "sha256": "4bcff8cf86b3fcafe91b0f1f544b3c1e0017c197d4ce6bb373423fcc76213e9b",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v59/part-4.b64",
-      "sha256": "228104674e477b9ef987ad8a398bb1eff5f0851455dc5236cd77262378bc18a8",
-      "size": 4018747
+      "path": "hotupdate/apk/v60/part-4.b64",
+      "sha256": "981a4a23ff0e72114fe55741a625a274ef52560c4fd4a15aa2dc688aea1bac4c",
+      "size": 4145866
     }
   ],
-  "notes": "2.5.9：Agent页左上角按钮展开/收起列表，对话框加大，配置建立时填好才创建、填好隐藏，支持从已安装AI应用拉取接入",
+  "notes": "2.5.10：视频做UI背景板（静音循环），右上角换探头奶蛙图",
   "animVersion": 40,
   "animAssets": [
     {
