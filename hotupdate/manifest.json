@@ -1,43 +1,53 @@
 {
-  "apkVersion": 65,
-  "apkVersionName": "2.5.15",
-  "versionCode": 65,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v65.apk",
-  "apkSha256": "cd8802b551f0a38a5d9f494deb9516b064542852b99d8ca93cc732b9adf21e73",
-  "apkSize": 20996810,
+  "apkVersion": 66,
+  "apkVersionName": "2.5.16",
+  "versionCode": 66,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v66.apk",
+  "apkSha256": "6ebf2647edba9ab81d7f87b89ab796a090d70eeab75769ec8460b92891c251a9",
+  "apkSize": 29709768,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v65/part-0.b64",
-      "sha256": "69cb549f21b11ea9e617ee6745b47b9c58295fb440360019cd91e8979317d9b2",
+      "path": "hotupdate/apk/v66/part-0.b64",
+      "sha256": "96fa0d57e3d9d8b16c30432984ca08e9d240a732a55eafcc63b16e05aa8dc320",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v65/part-1.b64",
-      "sha256": "c436d16bdbaa359da33fec0a20644042e084e66bcf910af47d965fdfbb7c2764",
+      "path": "hotupdate/apk/v66/part-1.b64",
+      "sha256": "c4b99065f91d26d04cac622cde2a00f16867505b05897d417b2498fc30e181d5",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v65/part-2.b64",
-      "sha256": "3c114eef335fe2e3fd655dfdbe24cf04c3119736052c8d73f871f0a386953967",
+      "path": "hotupdate/apk/v66/part-2.b64",
+      "sha256": "4a4348fb557da9be33436718f554e9262197c612b43b39775be5439fb65863e5",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v65/part-3.b64",
-      "sha256": "01d6f014dacdc0eb130f7d23dcf928c9d2dc91a77f1a3428d8ad2d01515420f1",
+      "path": "hotupdate/apk/v66/part-3.b64",
+      "sha256": "393b0ad00c6b6a00c06a53c25ebc0309e5a3a4b4c1a96cda6fc9c8417353e504",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v65/part-4.b64",
-      "sha256": "23ba899ed3f03778cb420d0836c420b92a427005f6e06dcea883840d6670012a",
+      "path": "hotupdate/apk/v66/part-4.b64",
+      "sha256": "469fc5a978b9a6c072f829724f1faea7376228701a210036a8acd459db435b1f",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v65/part-5.b64",
-      "sha256": "1d6d2419ffbc12368ab823d9e31a771591908d92f55130951579c2b222c2eb01",
-      "size": 25290
+      "path": "hotupdate/apk/v66/part-5.b64",
+      "sha256": "8f3144674e4060a7cd126362fe9be88b2781cc095f2a44e750928f4adab9cfa5",
+      "size": 4194304
+    },
+    {
+      "path": "hotupdate/apk/v66/part-6.b64",
+      "sha256": "5af41332b8fb70b417a56832128e6e0290ca813a2641093eb50d644396f5fab8",
+      "size": 4194304
+    },
+    {
+      "path": "hotupdate/apk/v66/part-7.b64",
+      "sha256": "2ee7e030c8b89d008fa9fe768f052f4323b97d5a82b4b2e67fde4d1b86705b13",
+      "size": 349640
     }
   ],
-  "notes": "2.5.15：全部弹窗换UI同风格透明玻璃质感（Agent设置/添加/编辑/删除、更新、字体颜色等）",
+  "notes": "2.5.16：合并 nwverse/naiwa-pet MIT 授权场景动作（气球/夹子/鱼群/听歌/孤独/沙发/电线/斜瞥/漂浮新增，云上睡觉覆盖），共57动作",
   "animVersion": 40,
   "animAssets": [
     {
