@@ -1,34 +1,34 @@
 {
-  "apkVersion": 41,
-  "apkVersionName": "2.4.15",
-  "versionCode": 41,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "77ff5926489db5efb9c610bf5b2f394d18608fba260fd199ad76ca4afaff217d",
+  "apkVersion": 42,
+  "apkVersionName": "2.4.16",
+  "versionCode": 42,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v42.apk",
+  "apkSha256": "894e3f48590e8e11559b146d87d014862f952656f1eae506295c9d502685cafc",
   "apkSize": 20783675,
   "apkParts": [
     {
-      "path": "hotupdate/apk/part-0.b64",
-      "sha256": "bedc21aac2065da7ec3aa4e68aca95dbf441ac7a3a0cdeecc84826eb5e280125",
+      "path": "hotupdate/apk/v42/part-0.b64",
+      "sha256": "1678f830838d20ebb9fc17f6b22f4d151eb2bad75dde545b3cc03e6d7a0e1def",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/part-1.b64",
+      "path": "hotupdate/apk/v42/part-1.b64",
       "sha256": "d3043af7ea889e869e076f4fb599394b514d9339eaa7d2e8b780cbb12d5d44ba",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/part-2.b64",
+      "path": "hotupdate/apk/v42/part-2.b64",
       "sha256": "511ee050404dad0b676e0cda4e5b4c2ba5c9117891c055da857dd9367c06edf6",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/part-3.b64",
+      "path": "hotupdate/apk/v42/part-3.b64",
       "sha256": "b578f0e0638f0ddee62297866faddef1565702223293771376a942837e3e2ef9",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/part-4.b64",
-      "sha256": "7c1216a99cd946823f3786c6add63077b2a72618c9bafbdaab285624bd3a5f82",
+      "path": "hotupdate/apk/v42/part-4.b64",
+      "sha256": "7fab2856a636f0c449b52a6b937e9d18708192abf671045ea8733c414accd476",
       "size": 4006459
     }
   ],
@@ -53,5 +53,5 @@
       "size": 583394
     }
   ],
-  "notes": "App页面右上角形象换成抖音奶蛙傲娇风格动画（自生成傲娇素材：抱胸扭头斜眼脸红点脚，60帧循环）；含2.4.14伸懒腰修复与底部页签"
+  "notes": "修复检查更新分片校验失败：分片改版本化路径避免CDN缓存不一致，下载校验失败自动换缓存参数重试3次并回退整包直链；含2.4.15傲娇动画"
 }
