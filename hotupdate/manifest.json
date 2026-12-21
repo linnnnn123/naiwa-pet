@@ -1,43 +1,43 @@
 {
-  "apkVersion": 64,
-  "apkVersionName": "2.5.14",
-  "versionCode": 64,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v64.apk",
-  "apkSha256": "7ef07b1e0252b9168b95cc95418f8bdea68056427f345a47a6038e609e3924d3",
-  "apkSize": 20992714,
+  "apkVersion": 65,
+  "apkVersionName": "2.5.15",
+  "versionCode": 65,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v65.apk",
+  "apkSha256": "cd8802b551f0a38a5d9f494deb9516b064542852b99d8ca93cc732b9adf21e73",
+  "apkSize": 20996810,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v64/part-0.b64",
-      "sha256": "1a4d537b7ce3a7fff7ed6a0c7e3aed4ce62d3456e5cb641f2d895dc457f8dd62",
+      "path": "hotupdate/apk/v65/part-0.b64",
+      "sha256": "69cb549f21b11ea9e617ee6745b47b9c58295fb440360019cd91e8979317d9b2",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v64/part-1.b64",
+      "path": "hotupdate/apk/v65/part-1.b64",
       "sha256": "c436d16bdbaa359da33fec0a20644042e084e66bcf910af47d965fdfbb7c2764",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v64/part-2.b64",
+      "path": "hotupdate/apk/v65/part-2.b64",
       "sha256": "3c114eef335fe2e3fd655dfdbe24cf04c3119736052c8d73f871f0a386953967",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v64/part-3.b64",
+      "path": "hotupdate/apk/v65/part-3.b64",
       "sha256": "01d6f014dacdc0eb130f7d23dcf928c9d2dc91a77f1a3428d8ad2d01515420f1",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v64/part-4.b64",
-      "sha256": "5c6da86d0fb39de6ed65cf40bb4a4c4273511697362b2cd2a9ae964fa7cd9985",
+      "path": "hotupdate/apk/v65/part-4.b64",
+      "sha256": "23ba899ed3f03778cb420d0836c420b92a427005f6e06dcea883840d6670012a",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v64/part-5.b64",
-      "sha256": "5dc39861436b177e6cce5af60efed8b029522f5faff4e73adc5b4105140417f0",
-      "size": 21194
+      "path": "hotupdate/apk/v65/part-5.b64",
+      "sha256": "1d6d2419ffbc12368ab823d9e31a771591908d92f55130951579c2b222c2eb01",
+      "size": 25290
     }
   ],
-  "notes": "2.5.14：应用改名奶家人（桌面与应用内标题同步）+在线UI配置支持随包发布",
+  "notes": "2.5.15：全部弹窗换UI同风格透明玻璃质感（Agent设置/添加/编辑/删除、更新、字体颜色等）",
   "animVersion": 40,
   "animAssets": [
     {
