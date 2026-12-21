@@ -1,29 +1,29 @@
 {
-  "apkVersion": 34,
-  "apkVersionName": "2.4.8",
-  "versionCode": 34,
+  "apkVersion": 35,
+  "apkVersionName": "2.4.9",
+  "versionCode": 35,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "4038b1fd0b44e4f587576a1321531d893fe3a03945e7ab245399532a942ffd69",
+  "apkSha256": "8f93b44f110b483fea4c437b7a2c049ebc3f1188b7d722cb406de71495331757",
   "apkSize": 16257445,
   "apkParts": [
     {
       "path": "hotupdate/apk/part-0.b64",
-      "sha256": "1825ba4ccfe995ba29f1609d3099cf8338d04fee51b534ceb4c877a3bc15da93",
+      "sha256": "d90eb05a00a7cb7211e9208129c6620a5ff63394c68cb9eec57dea74e9427f2d",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-1.b64",
-      "sha256": "51f3c6e70b8e39d4f5857e25f80bef41828fb874d1b4f3334011ce144e4408b7",
+      "sha256": "8c45f286e918f6743a7d6976964b7494d198e90e7b2f47e17558e1bc0a1ebe14",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-2.b64",
-      "sha256": "dbfc09cff22545f4d0d3854864b4b266aaa813f3649b88c9dd28c93e79d6cc58",
+      "sha256": "709de039fc371acf8e70c1ffe4daa43dff192bbc0c73db40c9a6bf7f94ce60a0",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-3.b64",
-      "sha256": "ac58eff34ad151b8892e63c83a4b257129280e29e48a168549f65da6bdb7bb8c",
+      "sha256": "ed21cff8f97edd58ab98a8f02938c7c1a4d91e01084e7a6a044d28efcfb9e57b",
       "size": 3674533
     }
   ],
@@ -42,5 +42,5 @@
       "size": 360050
     }
   ],
-  "notes": "新增边缘抓边露头：手动拖到屏幕左右/上下边界松手，奶蛙固定抓着边缘只露脑袋探头探脑，拖走解除；含2.4.7多形象修复与素材热更新"
+  "notes": "边缘抓边露出部位加大到胸口以上：左右上下四边均露脑袋到胸口/肚皮上沿；含2.4.8抓边、2.4.7多形象修复与素材热更新"
 }
