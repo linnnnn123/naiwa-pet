@@ -1,14 +1,14 @@
 {
-  "apkVersion": 40,
-  "apkVersionName": "2.4.14",
-  "versionCode": 40,
+  "apkVersion": 41,
+  "apkVersionName": "2.4.15",
+  "versionCode": 41,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "ad8cb03a201c26e17c45af147f0178fc1261dfcdb82d947013af5f66728d4381",
-  "apkSize": 20222451,
+  "apkSha256": "77ff5926489db5efb9c610bf5b2f394d18608fba260fd199ad76ca4afaff217d",
+  "apkSize": 20783675,
   "apkParts": [
     {
       "path": "hotupdate/apk/part-0.b64",
-      "sha256": "6586809dad655c8624b1126b5fb224f2d71257e760685095261cd16cc5aa3e3b",
+      "sha256": "bedc21aac2065da7ec3aa4e68aca95dbf441ac7a3a0cdeecc84826eb5e280125",
       "size": 4194304
     },
     {
@@ -28,8 +28,8 @@
     },
     {
       "path": "hotupdate/apk/part-4.b64",
-      "sha256": "e5bc45912a8239cecc9c71bd7e4236eec9d329ad3d6d46c2e077292ce5ea5d2a",
-      "size": 3445235
+      "sha256": "7c1216a99cd946823f3786c6add63077b2a72618c9bafbdaab285624bd3a5f82",
+      "size": 4006459
     }
   ],
   "animVersion": 40,
@@ -53,5 +53,5 @@
       "size": 583394
     }
   ],
-  "notes": "修复伸懒腰动作突然变大变小：逐帧按主体面积归一并统一底部锚点，手臂张开/举过头时身体不再缩小；功能/动作切换页签移到页面底部固定栏；含2.4.13 Agent API与单点固定"
+  "notes": "App页面右上角形象换成抖音奶蛙傲娇风格动画（自生成傲娇素材：抱胸扭头斜眼脸红点脚，60帧循环）；含2.4.14伸懒腰修复与底部页签"
 }
