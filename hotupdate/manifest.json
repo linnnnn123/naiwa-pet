@@ -1,35 +1,35 @@
 {
-  "apkVersion": 42,
-  "apkVersionName": "2.4.16",
-  "versionCode": 42,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v42.apk",
-  "apkSha256": "894e3f48590e8e11559b146d87d014862f952656f1eae506295c9d502685cafc",
-  "apkSize": 20783675,
+  "apkVersion": 43,
+  "apkVersionName": "2.4.17",
+  "versionCode": 43,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v43.apk",
+  "apkSha256": "17fd5a862477c8dbfcf6156681e37e772e329031d22760a941419e152a5d3948",
+  "apkSize": 20787771,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v42/part-0.b64",
-      "sha256": "1678f830838d20ebb9fc17f6b22f4d151eb2bad75dde545b3cc03e6d7a0e1def",
+      "path": "hotupdate/apk/v43/part-0.b64",
+      "sha256": "118c4e2d795ee7990d186b5e0c0d05f236ad88b1311b3082acd6a79d5df974cd",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v42/part-1.b64",
+      "path": "hotupdate/apk/v43/part-1.b64",
       "sha256": "d3043af7ea889e869e076f4fb599394b514d9339eaa7d2e8b780cbb12d5d44ba",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v42/part-2.b64",
+      "path": "hotupdate/apk/v43/part-2.b64",
       "sha256": "511ee050404dad0b676e0cda4e5b4c2ba5c9117891c055da857dd9367c06edf6",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v42/part-3.b64",
+      "path": "hotupdate/apk/v43/part-3.b64",
       "sha256": "b578f0e0638f0ddee62297866faddef1565702223293771376a942837e3e2ef9",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v42/part-4.b64",
-      "sha256": "7fab2856a636f0c449b52a6b937e9d18708192abf671045ea8733c414accd476",
-      "size": 4006459
+      "path": "hotupdate/apk/v43/part-4.b64",
+      "sha256": "a3caa33ff3c5568379ebc17161831cb8cc20628ebbefe62ee70ffb12108d8f7a",
+      "size": 4010555
     }
   ],
   "animVersion": 40,
@@ -53,5 +53,5 @@
       "size": 583394
     }
   ],
-  "notes": "修复检查更新分片校验失败：分片改版本化路径避免CDN缓存不一致，下载校验失败自动换缓存参数重试3次并回退整包直链；含2.4.15傲娇动画"
+  "notes": "修复检查更新分片校验失败：manifest改走GitHub API取最新版（raw CDN缓存忽略参数且节点不一致），分片改版本化路径，校验失败换缓存参数重试3次并回退整包直链；含2.4.15傲娇动画"
 }
