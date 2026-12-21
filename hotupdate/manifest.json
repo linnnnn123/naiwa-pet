@@ -1,35 +1,35 @@
 {
-  "apkVersion": 38,
-  "apkVersionName": "2.4.12",
-  "versionCode": 38,
+  "apkVersion": 39,
+  "apkVersionName": "2.4.13",
+  "versionCode": 39,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "b58eca6ea2cc084a3d7f8ec04d890b262d0d679d189a4877e413b9567e3a0937",
-  "apkSize": 19984805,
+  "apkSha256": "4329fa0ce96649c21b18006634329a66eda3f8d7b1e8d6186346be66b435e13d",
+  "apkSize": 19993075,
   "apkParts": [
     {
       "path": "hotupdate/apk/part-0.b64",
-      "sha256": "c63e45a04766c8c48857838bb4024171db8f4155a89b110720bd49ade657cd3d",
+      "sha256": "d83f8f1ab7238f415adc5bf17f53b8b033b3dc0794c385000d340e7beb72fd34",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-1.b64",
-      "sha256": "6d59d7b1d24c14393e2d70e22d837f45b3469e3035712d65bd3e1a4d37cf3773",
+      "sha256": "05dbf0d865834a51b523ce833ec7506b2887dae835cdd99fd982de20b2012690",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-2.b64",
-      "sha256": "252731bc22a0ba2d9abc0337b37a6d0a113c1bac30f20f541a7edfd7a830ed24",
+      "sha256": "5bbed9cf9ba139cbc548c81ce7e28be34d9619f862c68c98ad79194bdbcf98e6",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-3.b64",
-      "sha256": "c084e1c36dff4ec6d06e79cda6f2f73bc3d9d7433e5393a85b744be3d472701e",
+      "sha256": "cf44b2a47d0f2523a4f2b723520594d233841017ab89039f338b6bbd854d6e8d",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-4.b64",
-      "sha256": "cb089ff0d8166b56841fe88a06e7cc96b20b1dec4512a3d6aadccb13d3dba45c",
-      "size": 3207589
+      "sha256": "a016c5fb574d9540de367183ce0250eb6110fb4eaef040944907886a4b423621",
+      "size": 3215859
     }
   ],
   "animVersion": 37,
@@ -47,5 +47,5 @@
       "size": 475116
     }
   ],
-  "notes": "动作新开一页UI：顶部功能/动作双页签，48个动作独立成页，与放出/大小/更新/反馈等功能区块分开；含2.4.11大小统一与下边界不隐藏"
+  "notes": "接入Agent API模块：DeepSeek/OpenAI/通义/Claude/自定义OpenAI兼容，自填Key用AndroidKeyStore本地加密保存不上传；启用对话与屏幕读取隐私默认关，屏幕文字仅开启无障碍后主动发送时发往自配API，回复同步桌宠气泡；单点形象切换固定位置/取消固定（双击大笑、三击菜单保留）；含动作单独页UI"
 }
