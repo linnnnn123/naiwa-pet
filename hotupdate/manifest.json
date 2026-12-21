@@ -1,14 +1,14 @@
 {
-  "apkVersion": 31,
-  "apkVersionName": "2.4.5",
-  "versionCode": 31,
+  "apkVersion": 32,
+  "apkVersionName": "2.4.6",
+  "versionCode": 32,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "70114ce526bceae510e48106c2cd03ca74f516faef0608f4f82f3d2c7cbc3a41",
+  "apkSha256": "cd45d6e48ff09fe7858d00fa098fafd2ee4745cd2dd1e62e6cf732be8f91bcac",
   "apkSize": 15937957,
   "apkParts": [
     {
       "path": "hotupdate/apk/part-0.b64",
-      "sha256": "51a90c3a636cc44e08e64dbc9486227aca10fdefd6d4323e3afb2591beb5193f",
+      "sha256": "59a76e1d8e257c82ab1bf5d65703d3bc5359644e74cbf813d2a34748a5f14e78",
       "size": 4194304
     },
     {
@@ -23,9 +23,9 @@
     },
     {
       "path": "hotupdate/apk/part-3.b64",
-      "sha256": "9c2d09d2003ad7899334976622001a0266a9086113950e62d6fbafd66a7040ac",
+      "sha256": "5bf16211365dca3bb6a107e16b017ef785b1d724ba6af69a1033942402cd2590",
       "size": 3355045
     }
   ],
-  "notes": "打哈欠/跑/走重生成肢体明显+严格单主体去串格，其余流畅性优化"
+  "notes": "待机随机动作触发间隔改为15秒"
 }
