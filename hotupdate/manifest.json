@@ -1,46 +1,36 @@
 {
-  "apkVersion": 27,
-  "apkVersionName": "2.4.1",
-  "versionCode": 27,
+  "apkVersion": 28,
+  "apkVersionName": "2.4.2",
+  "versionCode": 28,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "8b1dd19d553b4f0c237bdda005d3019e8634fded5c659f771467cf69f19f70df",
-  "apkSize": 25309605,
+  "apkSha256": "6939c09f609b57210a8814980627a079a0b1d3ab7de193a7c6da44c8100441eb",
+  "apkSize": 20177317,
   "apkParts": [
     {
-      "path": "hotupdate/apk/part-00.b64",
-      "sha256": "5f6658d74590e56f878fd7b9eff6d911ad096270756693d58b920a17f2c6b5cb",
+      "path": "hotupdate/apk/part-0.b64",
+      "sha256": "d6bc11d98726103b974d7449cbae5bb78ecbe76d35a03a2485112ebb8f71e36a",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/part-01.b64",
-      "sha256": "b5c6cf7cfc5b5cea33d0d482bdfb262715eeae5bcde9273cc8b8a790d9dc6d35",
+      "path": "hotupdate/apk/part-1.b64",
+      "sha256": "c4656ab76364abde5b32d82ad49d19d46b63c8da99af9bb1c2e3fe94f786f8cf",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/part-02.b64",
-      "sha256": "c7cf158e9f2def3383d1716d26c8bc27f7bdf92518d5593708e4eb82fd32e7c9",
+      "path": "hotupdate/apk/part-2.b64",
+      "sha256": "dc2a658e3c46c30bf6ca4438bf804fcc4c5da3013bfc53259fda25f9ee2565a2",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/part-03.b64",
-      "sha256": "d0c7ed0b0f0f187512d98eda8aedcfb64e957ca09b335363a106081921480d7f",
+      "path": "hotupdate/apk/part-3.b64",
+      "sha256": "16fcc284ca4b2f9f58933835a3263393891e72ae032926886ba063e4712c93ae",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/part-04.b64",
-      "sha256": "0835c2f4d73cbbbbbac7fc7b8672db0bc3c18cbd4df246977e9257709118e165",
-      "size": 4194304
-    },
-    {
-      "path": "hotupdate/apk/part-05.b64",
-      "sha256": "3ac0cbfb41b8eb7b993c2414490bb2e40725540a7b086dea0250a956ca071f36",
-      "size": 4194304
-    },
-    {
-      "path": "hotupdate/apk/part-06.b64",
-      "sha256": "385a14f12e789eee444d40d7928af07f5011c62a3923f0ceb92f6bed2e1ed23b",
-      "size": 143781
+      "path": "hotupdate/apk/part-4.b64",
+      "sha256": "6e89ccb3e75a09750cb0a84c63597de6f286f62f0aaf3ac6e21c89ff56af146b",
+      "size": 3400101
     }
   ],
-  "notes": "帧间尺寸归一+统一锚点+去拖影+动作切换淡入"
+  "notes": "修复动作幅度大时邻格串入出现双形象：全图连通域只保留主体、去插帧重影"
 }
