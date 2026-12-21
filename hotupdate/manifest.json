@@ -1,43 +1,43 @@
 {
-  "apkVersion": 62,
-  "apkVersionName": "2.5.12",
-  "versionCode": 62,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v62.apk",
-  "apkSha256": "b3ab603d25b9663ebf22beb795bd30792b9bab884c858dd42afb92c782ee625d",
+  "apkVersion": 63,
+  "apkVersionName": "2.5.13",
+  "versionCode": 63,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v63.apk",
+  "apkSha256": "c5f8b1fbc2084d1e6c24ef74aaf26c7f68c0b27271246d144ce5943d6bb362a2",
   "apkSize": 20992714,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v62/part-0.b64",
-      "sha256": "d78d07dc580c145912b62121606da9531645b686e46fee7d431061f5e28100fd",
+      "path": "hotupdate/apk/v63/part-0.b64",
+      "sha256": "4abd0bfb3b2e28b610e839ac74fc2cd5aa54831e0b53353e893dff0b79e7ef70",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v62/part-1.b64",
+      "path": "hotupdate/apk/v63/part-1.b64",
       "sha256": "c436d16bdbaa359da33fec0a20644042e084e66bcf910af47d965fdfbb7c2764",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v62/part-2.b64",
+      "path": "hotupdate/apk/v63/part-2.b64",
       "sha256": "3c114eef335fe2e3fd655dfdbe24cf04c3119736052c8d73f871f0a386953967",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v62/part-3.b64",
+      "path": "hotupdate/apk/v63/part-3.b64",
       "sha256": "01d6f014dacdc0eb130f7d23dcf928c9d2dc91a77f1a3428d8ad2d01515420f1",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v62/part-4.b64",
-      "sha256": "2011ac3a035f14ae533e6829ecc6ecb80deefb050b8b1dfa23a657b2ed120e68",
+      "path": "hotupdate/apk/v63/part-4.b64",
+      "sha256": "ce38a4c914a8f1aedff9bb73c60c9c083e65cfff33e050e553957e3a26f21cfc",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v62/part-5.b64",
-      "sha256": "2d7457523139f47bcc9f66cd891adc2c9964af2b921e752383ab3416c615e063",
+      "path": "hotupdate/apk/v63/part-5.b64",
+      "sha256": "4a0b8f9f8199f7220d08f421470b4481fdc7f287b4510ebe913d61ef48d984fb",
       "size": 21194
     }
   ],
-  "notes": "2.5.12：功能页新增背景透明度滑杆（0-100%，实时生效并保存）",
+  "notes": "2.5.13：背景透明度调节+互动按钮更透明+自定义字体颜色（色板/RGB）一起打包",
   "animVersion": 40,
   "animAssets": [
     {
