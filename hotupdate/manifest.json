@@ -1,8 +1,8 @@
 {
-  "apkVersion": "2.2.0",
-  "versionCode": 23,
+  "apkVersion": "2.3.0",
+  "versionCode": 24,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "7c4b156b51e7bb8d43002bf0256cc84fa1cd17bf79b9cba7558a3f7f9b3c317c",
-  "apkSize": 26780069,
-  "notes": "豆包6核心动作30帧真帧动画"
+  "apkSha256": "73644c0d70bcc4d71086fab6d4ee80ac337eed5c6bae9760144a4cc820d92a98",
+  "apkSize": 27177381,
+  "notes": "48动作全部内置生图30帧序列插值60帧真帧动画"
 }
