@@ -1,31 +1,46 @@
 {
-  "apkVersion": 32,
-  "apkVersionName": "2.4.6",
-  "versionCode": 32,
+  "apkVersion": 33,
+  "apkVersionName": "2.4.7",
+  "versionCode": 33,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "cd45d6e48ff09fe7858d00fa098fafd2ee4745cd2dd1e62e6cf732be8f91bcac",
-  "apkSize": 15937957,
+  "apkSha256": "ff1bdae00bb2d836f62c30c452779d9d3de624f0a14d2c9c046f9dacc8d927bc",
+  "apkSize": 16257445,
   "apkParts": [
     {
       "path": "hotupdate/apk/part-0.b64",
-      "sha256": "59a76e1d8e257c82ab1bf5d65703d3bc5359644e74cbf813d2a34748a5f14e78",
+      "sha256": "c8e6d8f438a6e0cfee6a97d9b81c4d4b3969893e76d4dc48bf5521dbced51925",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-1.b64",
-      "sha256": "74bb8134f3f52a4d1e080029320f2049e909f707cc96ef9b61f496d10346599d",
+      "sha256": "8c45f286e918f6743a7d6976964b7494d198e90e7b2f47e17558e1bc0a1ebe14",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-2.b64",
-      "sha256": "3cffdd6acc6bcc158e0b5923fe1aed1279a1739682002f2e09bfd63f326adcdf",
+      "sha256": "709de039fc371acf8e70c1ffe4daa43dff192bbc0c73db40c9a6bf7f94ce60a0",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-3.b64",
-      "sha256": "5bf16211365dca3bb6a107e16b017ef785b1d724ba6af69a1033942402cd2590",
-      "size": 3355045
+      "sha256": "baaf4f9d006465a142f7b62d35ea1e7c1f27ffbdf0287ea35b6d887f1fd399bd",
+      "size": 3674533
     }
   ],
-  "notes": "待机随机动作触发间隔改为15秒"
+  "animVersion": 33,
+  "animAssets": [
+    {
+      "name": "eat.webp",
+      "path": "hotupdate/assets/eat.webp.b64",
+      "sha256": "a1893ccf3201756b325c408abd0cd6d88e8f909fd06f1a034cdb7511631ca5ee",
+      "size": 408328
+    },
+    {
+      "name": "think.webp",
+      "path": "hotupdate/assets/think.webp.b64",
+      "sha256": "011b2782ba5c13c50f3a0bb15c9c02c4a7c63a58dfe372094810d632504bfb03",
+      "size": 360050
+    }
+  ],
+  "notes": "吃饺子/思考多形象修复（严格单主体重切）；素材热更新接通：以后动作素材只推更新部分不用装整包；待机间隔15秒"
 }
