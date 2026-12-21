@@ -1,43 +1,43 @@
 {
-  "apkVersion": 63,
-  "apkVersionName": "2.5.13",
-  "versionCode": 63,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v63.apk",
-  "apkSha256": "c5f8b1fbc2084d1e6c24ef74aaf26c7f68c0b27271246d144ce5943d6bb362a2",
+  "apkVersion": 64,
+  "apkVersionName": "2.5.14",
+  "versionCode": 64,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v64.apk",
+  "apkSha256": "7ef07b1e0252b9168b95cc95418f8bdea68056427f345a47a6038e609e3924d3",
   "apkSize": 20992714,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v63/part-0.b64",
-      "sha256": "4abd0bfb3b2e28b610e839ac74fc2cd5aa54831e0b53353e893dff0b79e7ef70",
+      "path": "hotupdate/apk/v64/part-0.b64",
+      "sha256": "1a4d537b7ce3a7fff7ed6a0c7e3aed4ce62d3456e5cb641f2d895dc457f8dd62",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v63/part-1.b64",
+      "path": "hotupdate/apk/v64/part-1.b64",
       "sha256": "c436d16bdbaa359da33fec0a20644042e084e66bcf910af47d965fdfbb7c2764",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v63/part-2.b64",
+      "path": "hotupdate/apk/v64/part-2.b64",
       "sha256": "3c114eef335fe2e3fd655dfdbe24cf04c3119736052c8d73f871f0a386953967",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v63/part-3.b64",
+      "path": "hotupdate/apk/v64/part-3.b64",
       "sha256": "01d6f014dacdc0eb130f7d23dcf928c9d2dc91a77f1a3428d8ad2d01515420f1",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v63/part-4.b64",
-      "sha256": "ce38a4c914a8f1aedff9bb73c60c9c083e65cfff33e050e553957e3a26f21cfc",
+      "path": "hotupdate/apk/v64/part-4.b64",
+      "sha256": "5c6da86d0fb39de6ed65cf40bb4a4c4273511697362b2cd2a9ae964fa7cd9985",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v63/part-5.b64",
-      "sha256": "4a0b8f9f8199f7220d08f421470b4481fdc7f287b4510ebe913d61ef48d984fb",
+      "path": "hotupdate/apk/v64/part-5.b64",
+      "sha256": "5dc39861436b177e6cce5af60efed8b029522f5faff4e73adc5b4105140417f0",
       "size": 21194
     }
   ],
-  "notes": "2.5.13：背景透明度调节+互动按钮更透明+自定义字体颜色（色板/RGB）一起打包",
+  "notes": "2.5.14：应用改名奶家人（桌面与应用内标题同步）+在线UI配置支持随包发布",
   "animVersion": 40,
   "animAssets": [
     {
@@ -58,5 +58,17 @@
       "sha256": "6b314e9b2c2383bd09861220b35734629dabe03c4982f7f492a0690b613d6407",
       "size": 583394
     }
-  ]
+  ],
+  "configVersion": 1,
+  "config": {
+    "buttonPrimaryAlphaTop": 95,
+    "buttonPrimaryAlphaBottom": 55,
+    "buttonAlphaTop": 65,
+    "buttonAlphaBottom": 28,
+    "cardAlphaTop": 150,
+    "cardAlphaBottom": 95,
+    "navAlpha": 55,
+    "bgTransparencyDefault": 42,
+    "fontColorDefault": "#6B4A1F"
+  }
 }
