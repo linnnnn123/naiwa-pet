@@ -1,34 +1,34 @@
 {
-  "apkVersion": 43,
-  "apkVersionName": "2.4.17",
-  "versionCode": 43,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v43.apk",
-  "apkSha256": "17fd5a862477c8dbfcf6156681e37e772e329031d22760a941419e152a5d3948",
+  "apkVersion": 44,
+  "apkVersionName": "2.4.18",
+  "versionCode": 44,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v44.apk",
+  "apkSha256": "891151befb21b866fe64ec00b5197c499f5a910d0093ddd8e7b46b8b1cd79b42",
   "apkSize": 20787771,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v43/part-0.b64",
-      "sha256": "118c4e2d795ee7990d186b5e0c0d05f236ad88b1311b3082acd6a79d5df974cd",
+      "path": "hotupdate/apk/v44/part-0.b64",
+      "sha256": "4e0b27476e99951f38f1b0f92d8c4eae48c4212442d65abcd99e08c3bc07c4cf",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v43/part-1.b64",
+      "path": "hotupdate/apk/v44/part-1.b64",
       "sha256": "d3043af7ea889e869e076f4fb599394b514d9339eaa7d2e8b780cbb12d5d44ba",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v43/part-2.b64",
+      "path": "hotupdate/apk/v44/part-2.b64",
       "sha256": "511ee050404dad0b676e0cda4e5b4c2ba5c9117891c055da857dd9367c06edf6",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v43/part-3.b64",
+      "path": "hotupdate/apk/v44/part-3.b64",
       "sha256": "b578f0e0638f0ddee62297866faddef1565702223293771376a942837e3e2ef9",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v43/part-4.b64",
-      "sha256": "a3caa33ff3c5568379ebc17161831cb8cc20628ebbefe62ee70ffb12108d8f7a",
+      "path": "hotupdate/apk/v44/part-4.b64",
+      "sha256": "dbdb1f8ba7502b43977fe2a53ef5fed4407aa01d6e0b21b3128655910d0e3232",
       "size": 4010555
     }
   ],
@@ -53,5 +53,5 @@
       "size": 583394
     }
   ],
-  "notes": "修复检查更新分片校验失败：manifest改走GitHub API取最新版（raw CDN缓存忽略参数且节点不一致），分片改版本化路径，校验失败换缓存参数重试3次并回退整包直链；含2.4.15傲娇动画"
+  "notes": "Agent放第二页签（功能/Agent/动作）；按钮去掉序号；悬浮窗权限未开启显示跳转按钮、开启后自动消失"
 }
