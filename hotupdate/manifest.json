@@ -1,38 +1,38 @@
 {
-  "apkVersion": 39,
-  "apkVersionName": "2.4.13",
-  "versionCode": 39,
+  "apkVersion": 40,
+  "apkVersionName": "2.4.14",
+  "versionCode": 40,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "4329fa0ce96649c21b18006634329a66eda3f8d7b1e8d6186346be66b435e13d",
-  "apkSize": 19993075,
+  "apkSha256": "ad8cb03a201c26e17c45af147f0178fc1261dfcdb82d947013af5f66728d4381",
+  "apkSize": 20222451,
   "apkParts": [
     {
       "path": "hotupdate/apk/part-0.b64",
-      "sha256": "d83f8f1ab7238f415adc5bf17f53b8b033b3dc0794c385000d340e7beb72fd34",
+      "sha256": "6586809dad655c8624b1126b5fb224f2d71257e760685095261cd16cc5aa3e3b",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-1.b64",
-      "sha256": "05dbf0d865834a51b523ce833ec7506b2887dae835cdd99fd982de20b2012690",
+      "sha256": "d3043af7ea889e869e076f4fb599394b514d9339eaa7d2e8b780cbb12d5d44ba",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-2.b64",
-      "sha256": "5bbed9cf9ba139cbc548c81ce7e28be34d9619f862c68c98ad79194bdbcf98e6",
+      "sha256": "511ee050404dad0b676e0cda4e5b4c2ba5c9117891c055da857dd9367c06edf6",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-3.b64",
-      "sha256": "cf44b2a47d0f2523a4f2b723520594d233841017ab89039f338b6bbd854d6e8d",
+      "sha256": "b578f0e0638f0ddee62297866faddef1565702223293771376a942837e3e2ef9",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-4.b64",
-      "sha256": "a016c5fb574d9540de367183ce0250eb6110fb4eaef040944907886a4b423621",
-      "size": 3215859
+      "sha256": "e5bc45912a8239cecc9c71bd7e4236eec9d329ad3d6d46c2e077292ce5ea5d2a",
+      "size": 3445235
     }
   ],
-  "animVersion": 37,
+  "animVersion": 40,
   "animAssets": [
     {
       "name": "eat.webp",
@@ -45,7 +45,13 @@
       "path": "hotupdate/assets/think.webp.b64",
       "sha256": "0bc50afa1243fe5b7bfd48baaf348ee1c01f04dbf29b0cd0dbcc2dce82221462",
       "size": 475116
+    },
+    {
+      "name": "stretch.webp",
+      "path": "hotupdate/assets/stretch.webp.b64",
+      "sha256": "6b314e9b2c2383bd09861220b35734629dabe03c4982f7f492a0690b613d6407",
+      "size": 583394
     }
   ],
-  "notes": "接入Agent API模块：DeepSeek/OpenAI/通义/Claude/自定义OpenAI兼容，自填Key用AndroidKeyStore本地加密保存不上传；启用对话与屏幕读取隐私默认关，屏幕文字仅开启无障碍后主动发送时发往自配API，回复同步桌宠气泡；单点形象切换固定位置/取消固定（双击大笑、三击菜单保留）；含动作单独页UI"
+  "notes": "修复伸懒腰动作突然变大变小：逐帧按主体面积归一并统一底部锚点，手臂张开/举过头时身体不再缩小；功能/动作切换页签移到页面底部固定栏；含2.4.13 Agent API与单点固定"
 }
