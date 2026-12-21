@@ -1,41 +1,31 @@
 {
-  "apkVersion": 29,
-  "apkVersionName": "2.4.3",
-  "versionCode": 29,
+  "apkVersion": 30,
+  "apkVersionName": "2.4.4",
+  "versionCode": 30,
   "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim.apk",
-  "apkSha256": "b7c9bbcac2eb879876558ddf84e45d210de192508fc2111f29c22a99e06fbdf0",
-  "apkSize": 23503269,
+  "apkSha256": "d242b527177decd8d3c38c81359e641bd54640e2b9a49c2616b4a59e5d55b202",
+  "apkSize": 16298405,
   "apkParts": [
     {
       "path": "hotupdate/apk/part-0.b64",
-      "sha256": "26aac19a90dceea2e03ef2bfaafad2680616be9cfc9a35fef3b46ae458c81fa1",
+      "sha256": "f37d9a91072eccd3cb9ba645bb0f7cdb2098283e5575ca847f39196965bc38cb",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-1.b64",
-      "sha256": "bdce82f34cc7af1f2d6167b7c68947c33bb864615e2f09fbc031756775b711dd",
+      "sha256": "e3af1c8eb6262f2a373b82775ea22000183d4fdeea11f4023e37861b08759e6a",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-2.b64",
-      "sha256": "79b77eeee0b35a0281543d01952be33304149b9c9d02dbde469848e4b3970a9c",
+      "sha256": "d5ac75bf45682d244c3deb2d0ae979c8a1245a6fcb78b985b3e61367e64eb02d",
       "size": 4194304
     },
     {
       "path": "hotupdate/apk/part-3.b64",
-      "sha256": "2707ca57c3a7b944c9936caa13caf06fd4ec808dce3608244d0e065f6cb16297",
-      "size": 4194304
-    },
-    {
-      "path": "hotupdate/apk/part-4.b64",
-      "sha256": "c0d9beff89e9d5be45797cd305e730be60aa3468a62016492ea6964db51d8035",
-      "size": 4194304
-    },
-    {
-      "path": "hotupdate/apk/part-5.b64",
-      "sha256": "d45aecda5fb8e0236db2c9debeedf5718ea54fe28c17bbb52d777bebc788a4de",
-      "size": 2531749
+      "sha256": "91ee65638cf94652008edee3e72bc2ebd4a122145880edf69d6bfc3545de17e1",
+      "size": 3715493
     }
   ],
-  "notes": "反馈系统接入+动作流畅优化：轨迹平滑对齐、单源仿射中间帧无重影"
+  "notes": "待机自动随机动作+去虚化：整数位移中间帧、alpha锐化去半透明重影、去切换淡入"
 }
