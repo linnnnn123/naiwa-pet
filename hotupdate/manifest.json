@@ -1,48 +1,48 @@
 {
-  "apkVersion": 78,
-  "apkVersionName": "3.2.5",
-  "versionCode": 78,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v78.apk",
-  "apkSha256": "7c722d4a9358d5bf1c0bba4ef17b5eb94cfe351be01e6034fe2b359e84150435",
+  "apkVersion": 79,
+  "apkVersionName": "3.2.6",
+  "versionCode": 79,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v79.apk",
+  "apkSha256": "c1a71f27ecdc4c18cf2fda620dd0388cfeb4e050f8f4f15065f4f2075d7d3da3",
   "apkSize": 28055652,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v78/part-0.b64",
-      "sha256": "a965c4ab5f6d16d318a46311c89f4fd62789af18ec955bb0281bdb5449f41b0d",
+      "path": "hotupdate/apk/v79/part-0.b64",
+      "sha256": "870495d83fb4d1c42132679d198d4eb7506bae534d93ab5124d0d278d805a1d9",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v78/part-1.b64",
+      "path": "hotupdate/apk/v79/part-1.b64",
       "sha256": "2c1591bc6e3d7f41ce204068e1c475654d7eb000340463957b5d403b5cade4d4",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v78/part-2.b64",
+      "path": "hotupdate/apk/v79/part-2.b64",
       "sha256": "e7d47737e787444ad272d0068f675436e51c1d1290b3fb40c86f5fb09ad59229",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v78/part-3.b64",
+      "path": "hotupdate/apk/v79/part-3.b64",
       "sha256": "e992b42467b0cff713f70d6a01746c74cc22f2481760c09e0ac58effd4319267",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v78/part-4.b64",
+      "path": "hotupdate/apk/v79/part-4.b64",
       "sha256": "5152250598c82bce5159f09794e6a90353991bee78be2182ed57e23e94b40b09",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v78/part-5.b64",
+      "path": "hotupdate/apk/v79/part-5.b64",
       "sha256": "2d7b61a7872cbaea3e861ef4f852ccb5b8b79ec52e0f936759092ec4bcd8af85",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v78/part-6.b64",
-      "sha256": "31f1fda74487794a8dc956c4d485ef793280b2a77010efd6b02008ec14e6f23c",
+      "path": "hotupdate/apk/v79/part-6.b64",
+      "sha256": "f7b141a004e499a91c3f8473de5f36f621faf30e2fe53ffd1ef0fb1732b20024",
       "size": 2889828
     }
   ],
-  "notes": "3.2.5：删除围巾摇摇乐待机，动作103个（经典高瘦53/傲娇大脸6/Q版圆润44），所有素材速度恢复克隆合并时原样，形象二待机每8秒随机释放第二/三类动作",
+  "notes": "3.2.6：全屏沉浸式UI，隐藏状态栏时间栏与导航栏（边缘滑动临时唤出），底部页签去掉白底改透明悬浮，背景视频铺满全屏",
   "animVersion": 69,
   "animAssets": [],
   "configVersion": 1,
