@@ -1,53 +1,53 @@
 {
-  "apkVersion": 66,
-  "apkVersionName": "2.5.16",
-  "versionCode": 66,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v66.apk",
-  "apkSha256": "6ebf2647edba9ab81d7f87b89ab796a090d70eeab75769ec8460b92891c251a9",
-  "apkSize": 29709768,
+  "apkVersion": 67,
+  "apkVersionName": "2.5.17",
+  "versionCode": 67,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v67.apk",
+  "apkSha256": "06f79cf192fb77c79a8a87f04bbe6376877c2eacb69504a0742bbeafb310824d",
+  "apkSize": 32036690,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v66/part-0.b64",
-      "sha256": "96fa0d57e3d9d8b16c30432984ca08e9d240a732a55eafcc63b16e05aa8dc320",
+      "path": "hotupdate/apk/v67/part-0.b64",
+      "sha256": "5bf7375955374f72574ab0942d713185456830b224dc278426621d0502410067",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v66/part-1.b64",
-      "sha256": "c4b99065f91d26d04cac622cde2a00f16867505b05897d417b2498fc30e181d5",
+      "path": "hotupdate/apk/v67/part-1.b64",
+      "sha256": "606c5c0d7ea4042e26513af56af123a226adcdcf74c98a7993b4c9886012f106",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v66/part-2.b64",
-      "sha256": "4a4348fb557da9be33436718f554e9262197c612b43b39775be5439fb65863e5",
+      "path": "hotupdate/apk/v67/part-2.b64",
+      "sha256": "3ee293ee037dbebc68d3870ad369398c9df8f11353ab7f81f82a1dc7223a2a64",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v66/part-3.b64",
-      "sha256": "393b0ad00c6b6a00c06a53c25ebc0309e5a3a4b4c1a96cda6fc9c8417353e504",
+      "path": "hotupdate/apk/v67/part-3.b64",
+      "sha256": "1c1d2e8eb2259270dab5641201095d9f2c3d39c1182d8092195cf3b394595aad",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v66/part-4.b64",
-      "sha256": "469fc5a978b9a6c072f829724f1faea7376228701a210036a8acd459db435b1f",
+      "path": "hotupdate/apk/v67/part-4.b64",
+      "sha256": "be37c9ffde416f02f1247c9ac2f43c33b0226f51a7edab60fccd090aedbcb02f",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v66/part-5.b64",
-      "sha256": "8f3144674e4060a7cd126362fe9be88b2781cc095f2a44e750928f4adab9cfa5",
+      "path": "hotupdate/apk/v67/part-5.b64",
+      "sha256": "979c302b614b45e309bd49ab4ede16f34513ab57a87ac5b6621809e955a27639",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v66/part-6.b64",
-      "sha256": "5af41332b8fb70b417a56832128e6e0290ca813a2641093eb50d644396f5fab8",
+      "path": "hotupdate/apk/v67/part-6.b64",
+      "sha256": "4887cddcf70decd7ce45716891a67dc05c69c0ae4425bb2e2c9eadda084a2fe7",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v66/part-7.b64",
-      "sha256": "2ee7e030c8b89d008fa9fe768f052f4323b97d5a82b4b2e67fde4d1b86705b13",
-      "size": 349640
+      "path": "hotupdate/apk/v67/part-7.b64",
+      "sha256": "64bdac3fc80610bea9692996b3d90746faea6dc88b9c506ffee86afe5b7286da",
+      "size": 2676562
     }
   ],
-  "notes": "2.5.16：合并 nwverse/naiwa-pet MIT 授权场景动作（气球/夹子/鱼群/听歌/孤独/沙发/电线/斜瞥/漂浮新增，云上睡觉覆盖），共57动作",
+  "notes": "2.5.17：合并 Wievondii/milofrog MIT素材（待机/跑/挥手/大笑/伤心/思考覆盖，向左跑/等待/观察/环视新增），共61动作",
   "animVersion": 40,
   "animAssets": [
     {
