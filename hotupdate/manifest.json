@@ -1,48 +1,48 @@
 {
-  "apkVersion": 76,
-  "apkVersionName": "3.2.3",
-  "versionCode": 76,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v76.apk",
-  "apkSha256": "5bd3627e87c9aabf8af093855ec6c3c5366cc794b2fdab3eef50bcb18dfb6ff7",
+  "apkVersion": 77,
+  "apkVersionName": "3.2.4",
+  "versionCode": 77,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v77.apk",
+  "apkSha256": "d7873afaf469b6d5bb917e3ca13b2261690596fbb8675ddbbad49362cf3fe588",
   "apkSize": 28055652,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v76/part-0.b64",
-      "sha256": "7b26e5a0f91a78844bbb3dc9177800bf7f06bbbdc9e1f2f19e9981117cc1a873",
+      "path": "hotupdate/apk/v77/part-0.b64",
+      "sha256": "a1cb8ea22167269d128f75234b5b746ef38ff9c85c89727c75d431a48a6702d9",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v76/part-1.b64",
-      "sha256": "8986f4e565021ad9142b4b77e8132a3f3b88540fb142aaffed7c3e84d6b40e56",
+      "path": "hotupdate/apk/v77/part-1.b64",
+      "sha256": "111eb66016e1afcf3bafe65e58eb46e508b15075d936f239faa09f12764669fb",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v76/part-2.b64",
-      "sha256": "c735fed012491650255b11c8f812fe59d9fe582922c620636c3338309554f679",
+      "path": "hotupdate/apk/v77/part-2.b64",
+      "sha256": "5070c2ab4fab031042ebcbc3f918158ca5bab1bfadda15f5719102dee34494e0",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v76/part-3.b64",
-      "sha256": "3540caec31f2e0d31923625733ec0eca8a70e2edc3751100cf294869092d0a61",
+      "path": "hotupdate/apk/v77/part-3.b64",
+      "sha256": "90efad220c5d3d5358674a0dfd4fee9c6f056ebe5c37d885480dc930f2692af7",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v76/part-4.b64",
-      "sha256": "ebb2f3700608c2047667eac3f41319b235f14eafc1153374d6137fcaeec683b9",
+      "path": "hotupdate/apk/v77/part-4.b64",
+      "sha256": "d7f0e0bd8677e9987aca8ba26bf311c7b8b3de3d4e1cc0f7f1c0879cb2cfe7f6",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v76/part-5.b64",
-      "sha256": "1d2daf3be3d2d7c5a29f852f276293ca2b0c940bd2afa65029eb63ae32014988",
+      "path": "hotupdate/apk/v77/part-5.b64",
+      "sha256": "0703a810b948d9d201b25780f40688ddfda9d544e56fd2e6386b08242d97f745",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v76/part-6.b64",
-      "sha256": "18857e47c5e01baa24a8fb70e75f942ca8c63e3c71e2d212bdc9be89245387e9",
+      "path": "hotupdate/apk/v77/part-6.b64",
+      "sha256": "d26af90ff7be92be7e295cda47a1047aa5ca99261662d02dffb7f1ae9203c45e",
       "size": 2889828
     }
   ],
-  "notes": "3.2.3：删除围巾摇摇乐待机，形象二待机改用Q版待机，动作103个（经典高瘦53/傲娇大脸6/Q版圆润44）",
+  "notes": "3.2.4：删除围巾摇摇乐待机，形象二待机改用Q版待机，动作103个（经典高瘦53/傲娇大脸6/Q版圆润44），所有素材速度恢复克隆合并时原样",
   "animVersion": 69,
   "animAssets": [],
   "configVersion": 1,
