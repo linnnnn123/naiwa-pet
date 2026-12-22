@@ -1,48 +1,48 @@
 {
-  "apkVersion": 72,
-  "apkVersionName": "3.1.1",
-  "versionCode": 72,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v72.apk",
-  "apkSha256": "3715802f9da86406b59ef11ef5a2ee440c137a6a81dbf7a143465a8448482f0c",
-  "apkSize": 28055652,
+  "apkVersion": 73,
+  "apkVersionName": "3.2",
+  "versionCode": 73,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v73.apk",
+  "apkSha256": "d0d9f600b25e609198ddde6983945d537fd5caa0b3ab26e25239ad78772048b7",
+  "apkSize": 28956848,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v72/part-0.b64",
-      "sha256": "c4909c8ecfd5c2276e7ebe0acdefc69112bd702500c350403981d954f7223a5f",
+      "path": "hotupdate/apk/v73/part-0.b64",
+      "sha256": "54ac3b8adb4245331905a3e98819de7e39204ca37f592aede9c29e6523b8a503",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v72/part-1.b64",
+      "path": "hotupdate/apk/v73/part-1.b64",
       "sha256": "2c1591bc6e3d7f41ce204068e1c475654d7eb000340463957b5d403b5cade4d4",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v72/part-2.b64",
+      "path": "hotupdate/apk/v73/part-2.b64",
       "sha256": "e7d47737e787444ad272d0068f675436e51c1d1290b3fb40c86f5fb09ad59229",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v72/part-3.b64",
-      "sha256": "e992b42467b0cff713f70d6a01746c74cc22f2481760c09e0ac58effd4319267",
+      "path": "hotupdate/apk/v73/part-3.b64",
+      "sha256": "4bf18b28650d593d342c0fb42901ed797f80725a450856288fd0bb907fe62d74",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v72/part-4.b64",
-      "sha256": "5152250598c82bce5159f09794e6a90353991bee78be2182ed57e23e94b40b09",
+      "path": "hotupdate/apk/v73/part-4.b64",
+      "sha256": "453b40f29191156b6cc51013079c685e7b768392322a5f87ff291e9190d0dd33",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v72/part-5.b64",
-      "sha256": "2d7b61a7872cbaea3e861ef4f852ccb5b8b79ec52e0f936759092ec4bcd8af85",
+      "path": "hotupdate/apk/v73/part-5.b64",
+      "sha256": "391eac5f688c107e0f7e94d09db58fd081dc5df038f5b1a47058f4feca707524",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v72/part-6.b64",
-      "sha256": "005659e7164d7b5f6e2b92e292f5d1c08b3ad12530e7d699ca83910b14f0dfab",
-      "size": 2889828
+      "path": "hotupdate/apk/v73/part-6.b64",
+      "sha256": "a56fdc4c63a977ed12e2b8a53c90b66c824882c95787b013e75f44a652adb909",
+      "size": 3791024
     }
   ],
-  "notes": "3.1.1：捧腹大笑素材替换为用户提供的GIF（抠图去白底，60帧7.77秒原速，笑声延到张嘴时响），其余103个动作不变",
+  "notes": "3.2：新增两种形象切换（形象一经典高瘦待机+第一类53个随机；形象二Q版围巾左右摇摆待机+第二/三类50个随机），动作共104个，自动触发动作按形象匹配",
   "animVersion": 69,
   "animAssets": [],
   "configVersion": 1,
