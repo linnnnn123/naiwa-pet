@@ -1,38 +1,48 @@
 {
-  "apkVersion": 69,
-  "apkVersionName": "2.5.19",
-  "versionCode": 69,
-  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v69.apk",
-  "apkSha256": "7475b2576ca7aefe1b1a5454375b79dc104d29634cd73a4a4fdd740b0577667b",
-  "apkSize": 19885538,
+  "apkVersion": 70,
+  "apkVersionName": "2.5.20",
+  "versionCode": 70,
+  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v70.apk",
+  "apkSha256": "934c34c33450cdb35ce7338b5acde2cfeb287b9269c273901581adfc496d51f2",
+  "apkSize": 27617516,
   "apkParts": [
     {
-      "path": "hotupdate/apk/v69/part-0.b64",
-      "sha256": "9aabf0a4e4f6f243214fac38b1994ceaf3fe135400226770a5114ff05366c7d8",
+      "path": "hotupdate/apk/v70/part-0.b64",
+      "sha256": "755f103449bd1aa73dfa46126c15e2762877bd8e0b661c83898570dcb37f59c5",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v69/part-1.b64",
-      "sha256": "7ca5bce2d4e14c968b682d343e37ced0d56b92d46e0440a868064ae9bdacbb20",
+      "path": "hotupdate/apk/v70/part-1.b64",
+      "sha256": "0c86c99f2c25b0ef8b341ac2888d69d93c5a6cf697c485c30418dbb4765e1c2b",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v69/part-2.b64",
-      "sha256": "9f8aecf3f4350c8a12fc91a8866734c75f80208d8cf44e69ceabcebab580d7f8",
+      "path": "hotupdate/apk/v70/part-2.b64",
+      "sha256": "92d5202d43ed53bc96d7f7aa491e539baf7358e33a18405bd067e45fef8e98c9",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v69/part-3.b64",
-      "sha256": "be887402e85c3c0b7141328b22595d7d77cb2040ef1955831fdfa5b2add0c107",
+      "path": "hotupdate/apk/v70/part-3.b64",
+      "sha256": "4ada09c7ba65797eb477ab8099869efad5e460f37c9988450affa663fa57b547",
       "size": 4194304
     },
     {
-      "path": "hotupdate/apk/v69/part-4.b64",
-      "sha256": "adaa626b1e8fd21405f30652f86ccd7bb5418dc1a60cdfa734d17056f2bbd6b8",
-      "size": 3108322
+      "path": "hotupdate/apk/v70/part-4.b64",
+      "sha256": "a14641ba15cdb8abed3945717dacd948820bb0a76b2bb1937a31a43b70a978f1",
+      "size": 4194304
+    },
+    {
+      "path": "hotupdate/apk/v70/part-5.b64",
+      "sha256": "bff15bf5cd7dfb3ed77408c50b399d81524c2f1c340fabd298924118bc61e16c",
+      "size": 4194304
+    },
+    {
+      "path": "hotupdate/apk/v70/part-6.b64",
+      "sha256": "d217142e664fd92ae9895b2ebbb97be06b0571f8145aca003da18c33ef19ca67",
+      "size": 2451692
     }
   ],
-  "notes": "2.5.19：自有41动作素材分开备份不再打包，动作全用合并素材共27个（nwverse/milofrog/YuLing）",
+  "notes": "2.5.20：合并素材扩到103个动作（新增Maple/gooder/sandy/erich/wzy/TarelX/chunchiehhou/moster授权素材），自有素材分开不打包",
   "animVersion": 69,
   "animAssets": [],
   "configVersion": 1,
