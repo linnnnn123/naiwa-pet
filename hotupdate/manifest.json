@@ -1,48 +1,48 @@
 {
- "apkVersion": 85,
- "apkVersionName": "3.3.2",
- "versionCode": 85,
- "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v85.apk",
- "apkSha256": "3a831292747f66d0b98b258cf12664a411677eb55a464303c2d0c0ea599e2e76",
- "apkSize": 28063925,
+ "apkVersion": 86,
+ "apkVersionName": "3.3.3",
+ "versionCode": 86,
+ "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v86.apk",
+ "apkSha256": "e63424aaa2aea7ba802bab53c540afb6f806ffc12f83aa47e41fdf8f88e3b87c",
+ "apkSize": 28068021,
  "apkParts": [
   {
-   "path": "hotupdate/apk/v85/part-0.b64",
-   "sha256": "a07da1345491ba50365bc3241aabbd818b8c4e374dba3e4668e07215f55cde5d",
+   "path": "hotupdate/apk/v86/part-0.b64",
+   "sha256": "7483ed87bda0c95830ad68f3a3dc5143ad315e95eb227117e413a936f077768d",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v85/part-1.b64",
+   "path": "hotupdate/apk/v86/part-1.b64",
    "sha256": "6f5dae183822409f1ad1af4671e9f9f20965d9f7d19649e6cf1b859076aabb28",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v85/part-2.b64",
+   "path": "hotupdate/apk/v86/part-2.b64",
    "sha256": "bc8424664cddbab150b90027a88a36e7b0af2853cb5b51244b6a7cdbe512da40",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v85/part-3.b64",
+   "path": "hotupdate/apk/v86/part-3.b64",
    "sha256": "2f03b26198d6367844676ebb11a9f437a622a94cecd6596a557960b060d0cdf0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v85/part-4.b64",
+   "path": "hotupdate/apk/v86/part-4.b64",
    "sha256": "c24624eab60b17d1838265d811cab6059cb4c66787667e902ff75719262d9828",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v85/part-5.b64",
+   "path": "hotupdate/apk/v86/part-5.b64",
    "sha256": "f43e3d0ea99e3c6d53103ad56391b8cfb9f23bc47a09f612498e406f712404c6",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v85/part-6.b64",
-   "sha256": "c024bbd9d96af7b215a047b0ae9018ab41d1bca2fc3da92b450229a8bdc60140",
-   "size": 2898101
+   "path": "hotupdate/apk/v86/part-6.b64",
+   "sha256": "c4394177cccd96a75571c6150229a6f80078cbf1712f6c03994ab1bdcc7c5271",
+   "size": 2902197
   }
  ],
- "notes": "3.3.2：修复更新检查/下载并行竞态导致的 tmp 文件不存在报错；检查下载串行化、错误提示友好化",
+ "notes": "3.3.3：反馈管理合并进主 App，管理员隐藏解锁（底部版本号连点7次输令牌），普通用户界面不变",
  "animVersion": 69,
  "animAssets": [],
  "configVersion": 2,
