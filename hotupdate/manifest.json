@@ -1,48 +1,48 @@
 {
- "apkVersion": 92,
- "apkVersionName": "3.3.9",
- "versionCode": 92,
- "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v92.apk",
- "apkSha256": "2f8f7f5a673956dba9af890700c03ff2eb33c482f014f76865fa0ca3054b2b5b",
+ "apkVersion": 93,
+ "apkVersionName": "3.4.0",
+ "versionCode": 93,
+ "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v93.apk",
+ "apkSha256": "37280a5af47680b5ba1f690716a724a85f7cdb2940893f8cd36bd2bc16e31a67",
  "apkSize": 28100866,
  "apkParts": [
   {
-   "path": "hotupdate/apk/v92/part-0.b64",
-   "sha256": "1e71a09be3a480df13abd043faff804c61c6f08a8a99b8bb36abefc223e6b73f",
+   "path": "hotupdate/apk/v93/part-0.b64",
+   "sha256": "dde009866cd4508f3d6aeaf027189ec05f0f77477379474b812e477472a50552",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v92/part-1.b64",
+   "path": "hotupdate/apk/v93/part-1.b64",
    "sha256": "6f5dae183822409f1ad1af4671e9f9f20965d9f7d19649e6cf1b859076aabb28",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v92/part-2.b64",
+   "path": "hotupdate/apk/v93/part-2.b64",
    "sha256": "bc8424664cddbab150b90027a88a36e7b0af2853cb5b51244b6a7cdbe512da40",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v92/part-3.b64",
+   "path": "hotupdate/apk/v93/part-3.b64",
    "sha256": "2f03b26198d6367844676ebb11a9f437a622a94cecd6596a557960b060d0cdf0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v92/part-4.b64",
+   "path": "hotupdate/apk/v93/part-4.b64",
    "sha256": "c24624eab60b17d1838265d811cab6059cb4c66787667e902ff75719262d9828",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v92/part-5.b64",
+   "path": "hotupdate/apk/v93/part-5.b64",
    "sha256": "f43e3d0ea99e3c6d53103ad56391b8cfb9f23bc47a09f612498e406f712404c6",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v92/part-6.b64",
-   "sha256": "4194317e8e5c3614d38eba6d40a38e4a1b8a8dd4319811e14ded1a20e303f5ff",
+   "path": "hotupdate/apk/v93/part-6.b64",
+   "sha256": "ce26df2efa90f0779e9ceee0cb45444afd4207bd7cd08d1dd908328975e470c0",
    "size": 2935042
   }
  ],
- "notes": "3.3.9：节日限定圣诞帽，功能页形象切换卡开关，双形象适用",
+ "notes": "3.4.0：节日限定圣诞帽+通用配饰资源包机制，以后换配饰在线下发不推包",
  "animVersion": 69,
  "animAssets": [],
  "configVersion": 3,
@@ -150,5 +150,27 @@
    }
   ],
   "christmasHatDefault": false
+ },
+ "accessory": {
+  "version": 1,
+  "id": "christmas-hat",
+  "name": "节日限定 · 圣诞帽",
+  "file": "christmas-hat.webp",
+  "path": "hotupdate/accessory/christmas-hat-v1.webp.b64",
+  "sha256": "17b8567eb48f64465d0b4bfe6c33bdc46fcb77cba300670f5f229a2e60658343",
+  "size": 27438,
+  "defaultOn": false,
+  "form1": {
+   "w": 154,
+   "cx": 180,
+   "anchorY": 40,
+   "rot": -6
+  },
+  "form2": {
+   "w": 211,
+   "cx": 156,
+   "anchorY": 66,
+   "rot": -6
+  }
  }
 }
