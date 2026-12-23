@@ -1,51 +1,51 @@
 {
- "apkVersion": 82,
- "apkVersionName": "3.2.9",
- "versionCode": 82,
- "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v82.apk",
- "apkSha256": "ccaca1643697f15529e9d10eb7554f140897b4773875539ef84548a0d9b2f529",
+ "apkVersion": 83,
+ "apkVersionName": "3.3.0",
+ "versionCode": 83,
+ "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v83.apk",
+ "apkSha256": "58809677608796061a0f4aa08d402421de12716bb9d3860e1e86a4044b1906b7",
  "apkSize": 28059829,
  "apkParts": [
   {
-   "path": "hotupdate/apk/v82/part-0.b64",
-   "sha256": "a59e25f1c3d5d4b44ea3654a69577088c3067944aef8aaeee3da814d8ca3d776",
+   "path": "hotupdate/apk/v83/part-0.b64",
+   "sha256": "12a89e26c0a186085649f2fd7675a4b009abb0acaa5c14797de8430250ae584e",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v82/part-1.b64",
+   "path": "hotupdate/apk/v83/part-1.b64",
    "sha256": "6f5dae183822409f1ad1af4671e9f9f20965d9f7d19649e6cf1b859076aabb28",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v82/part-2.b64",
+   "path": "hotupdate/apk/v83/part-2.b64",
    "sha256": "bc8424664cddbab150b90027a88a36e7b0af2853cb5b51244b6a7cdbe512da40",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v82/part-3.b64",
+   "path": "hotupdate/apk/v83/part-3.b64",
    "sha256": "2f03b26198d6367844676ebb11a9f437a622a94cecd6596a557960b060d0cdf0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v82/part-4.b64",
+   "path": "hotupdate/apk/v83/part-4.b64",
    "sha256": "c24624eab60b17d1838265d811cab6059cb4c66787667e902ff75719262d9828",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v82/part-5.b64",
+   "path": "hotupdate/apk/v83/part-5.b64",
    "sha256": "f43e3d0ea99e3c6d53103ad56391b8cfb9f23bc47a09f612498e406f712404c6",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v82/part-6.b64",
-   "sha256": "343884ecfaf6239832165702134395a1ca1194271c39c89d7cefa4a4e4ae7029",
+   "path": "hotupdate/apk/v83/part-6.b64",
+   "sha256": "5a4fb6559dfac5c27dbe0a756515397e0d2c38b1d4264862c559e7abbdc6b4ee",
    "size": 2894005
   }
  ],
- "notes": "3.2.9：反馈接入自有后台（失败自动回退邮箱提交）",
+ "notes": "3.3.0：王者式热更新一期，配置/规则全外置（接口/台词/节奏/手势默认/菜单在线改）",
  "animVersion": 69,
  "animAssets": [],
- "configVersion": 1,
+ "configVersion": 2,
  "config": {
   "buttonPrimaryAlphaTop": 95,
   "buttonPrimaryAlphaBottom": 55,
@@ -55,6 +55,99 @@
   "cardAlphaBottom": 95,
   "navAlpha": 55,
   "bgTransparencyDefault": 42,
-  "fontColorDefault": "#6B4A1F"
+  "fontColorDefault": "#6B4A1F",
+  "feedbackPrimaryUrl": "http://naiwa.atwebpages.com/feedback.php",
+  "feedbackFallbackUrl": "https://formsubmit.co/ajax/linnnnn123321@gmail.com",
+  "chatLines": [
+   "在呢在呢，今天想聊点啥？",
+   "齁齁，你终于理我啦",
+   "我刚在发呆，你就来了",
+   "陪我玩一会儿嘛",
+   "今天也要开开心心的！",
+   "你戳我，我就陪你聊天"
+  ],
+  "bubbleDurationSec": 3.6,
+  "form1IdleIntervalSec": 15,
+  "form2IntervalSec": 8,
+  "gestureSingleDefault": "fixed",
+  "gestureDoubleDefault": "action:laugh",
+  "gestureDoubleForm2Default": "action:moster_crawllaugh",
+  "gestureLongDefault": "menu",
+  "menuItemsForm1": [
+   {
+    "label": "固定位置",
+    "action": "fixed"
+   },
+   {
+    "label": "捧腹大笑",
+    "action": "laugh"
+   },
+   {
+    "label": "功夫",
+    "action": "kungfu"
+   },
+   {
+    "label": "比耶",
+    "action": "chun_peace"
+   },
+   {
+    "label": "扭动一下",
+    "action": "chun_wiggle"
+   },
+   {
+    "label": "开心一下",
+    "action": "chun_laugh"
+   },
+   {
+    "label": "聊天",
+    "action": "chat"
+   },
+   {
+    "label": "哄睡",
+    "action": "sleep"
+   },
+   {
+    "label": "关闭桌宠",
+    "action": "close"
+   }
+  ],
+  "menuItemsForm2": [
+   {
+    "label": "固定位置",
+    "action": "fixed"
+   },
+   {
+    "label": "爬行大笑",
+    "action": "moster_crawllaugh"
+   },
+   {
+    "label": "吃点心",
+    "action": "tarelx_snack"
+   },
+   {
+    "label": "玩球",
+    "action": "tarelx_playv2"
+   },
+   {
+    "label": "待机一下",
+    "action": "tarelx_idle"
+   },
+   {
+    "label": "开心一下",
+    "action": "tarelx_happy"
+   },
+   {
+    "label": "聊天",
+    "action": "chat"
+   },
+   {
+    "label": "哄睡",
+    "action": "tarelx_sleep"
+   },
+   {
+    "label": "关闭桌宠",
+    "action": "close"
+   }
+  ]
  }
 }
