@@ -1,48 +1,48 @@
 {
- "apkVersion": 88,
- "apkVersionName": "3.3.5",
- "versionCode": 88,
- "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v88.apk",
- "apkSha256": "9f8eb3cf3ce3b34ce43fc96979c60640f76f0c516974f5e2122976e82b016cee",
- "apkSize": 28068021,
+ "apkVersion": 89,
+ "apkVersionName": "3.3.6",
+ "versionCode": 89,
+ "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v89.apk",
+ "apkSha256": "91e26f546a76ad73d91afafe8a703479b9b817146a850e7c21d908d03ab18942",
+ "apkSize": 28072117,
  "apkParts": [
   {
-   "path": "hotupdate/apk/v88/part-0.b64",
-   "sha256": "bc276bdcf7f987afaef0461b4e4c77c5564ecea32694030d7049e734becf3778",
+   "path": "hotupdate/apk/v89/part-0.b64",
+   "sha256": "c0094df6b095520f27270556419dd24d6e44548ce1dd887c6bca636cf32b13e0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v88/part-1.b64",
+   "path": "hotupdate/apk/v89/part-1.b64",
    "sha256": "6f5dae183822409f1ad1af4671e9f9f20965d9f7d19649e6cf1b859076aabb28",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v88/part-2.b64",
+   "path": "hotupdate/apk/v89/part-2.b64",
    "sha256": "bc8424664cddbab150b90027a88a36e7b0af2853cb5b51244b6a7cdbe512da40",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v88/part-3.b64",
+   "path": "hotupdate/apk/v89/part-3.b64",
    "sha256": "2f03b26198d6367844676ebb11a9f437a622a94cecd6596a557960b060d0cdf0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v88/part-4.b64",
+   "path": "hotupdate/apk/v89/part-4.b64",
    "sha256": "c24624eab60b17d1838265d811cab6059cb4c66787667e902ff75719262d9828",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v88/part-5.b64",
+   "path": "hotupdate/apk/v89/part-5.b64",
    "sha256": "f43e3d0ea99e3c6d53103ad56391b8cfb9f23bc47a09f612498e406f712404c6",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v88/part-6.b64",
-   "sha256": "275cf7e119a5c4f9191deb51fcdef0a9f09059becb81c3bf6b908e428e31bcae",
-   "size": 2902197
+   "path": "hotupdate/apk/v89/part-6.b64",
+   "sha256": "0b1af67ec284fa35b036a69d796ba7dc04a15b4689c1e1931c81778754a5bfce",
+   "size": 2906293
   }
  ],
- "notes": "3.3.5：修复更新卡发现新版却没有下载按钮，更新卡内直接下载并安装（带进度）",
+ "notes": "3.3.6：下载新版时通知栏显示进度，下拉任务栏可见；下载完成点通知安装，失败点通知重试",
  "animVersion": 69,
  "animAssets": [],
  "configVersion": 2,
