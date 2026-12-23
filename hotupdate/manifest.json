@@ -45,7 +45,7 @@
  "notes": "",
  "animVersion": 69,
  "animAssets": [],
- "configVersion": 5,
+ "configVersion": 6,
  "config": {
   "buttonPrimaryAlphaTop": 95,
   "buttonPrimaryAlphaBottom": 55,
@@ -150,7 +150,14 @@
    }
   ],
   "christmasHatDefault": false,
-  "edgePeekSwap": true
+  "edgePeekSwap": false,
+  "petParams": {
+   "edgeLeftDeg": 55,
+   "edgeRightDeg": -55,
+   "edgeCenterOut": 0.12,
+   "edgeScale": 0.85,
+   "laughDelayMs": 2300
+  }
  },
  "accessory": {
   "version": 1,
