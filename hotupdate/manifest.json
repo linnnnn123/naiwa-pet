@@ -45,7 +45,7 @@
  "notes": "",
  "animVersion": 69,
  "animAssets": [],
- "configVersion": 4,
+ "configVersion": 5,
  "config": {
   "buttonPrimaryAlphaTop": 95,
   "buttonPrimaryAlphaBottom": 55,
@@ -149,7 +149,8 @@
     "action": "close"
    }
   ],
-  "christmasHatDefault": false
+  "christmasHatDefault": false,
+  "edgePeekSwap": true
  },
  "accessory": {
   "version": 1,
