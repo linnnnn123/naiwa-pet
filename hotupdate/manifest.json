@@ -3,7 +3,7 @@
  "apkVersionName": "3.4.3",
  "versionCode": 96,
  "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v96.apk",
- "apkSha256": "4836385767eabc87cc5870f609ac42cb8ab185b42db18ae82041664da0db3359",
+ "apkSha256": "f4e9d5ae8aa3b1a1b20acc8d39e3eff0035d7b7b5eadd2d312a8011a22d3c89a",
  "apkSize": 28109058,
  "apkParts": [
   {
@@ -38,11 +38,11 @@
   },
   {
    "path": "hotupdate/apk/v96/part-6.b64",
-   "sha256": "1ca90c13d7e6e1e1b82b3f3e02469cdf42628286f7811a468ff881289b00d499",
+   "sha256": "2b7635ce0020d9b9907146ff9c11cee790ae08ee5b92a78b267e6b0512cdb139",
    "size": 2943234
   }
  ],
- "notes": "3.4.3：新包先作草稿，管理员审核后决定是否推送，更新说明可编辑、可开关显示",
+ "notes": "",
  "animVersion": 69,
  "animAssets": [],
  "configVersion": 3,
