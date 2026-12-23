@@ -1,48 +1,48 @@
 {
- "apkVersion": 93,
- "apkVersionName": "3.4.0",
- "versionCode": 93,
- "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v93.apk",
- "apkSha256": "37280a5af47680b5ba1f690716a724a85f7cdb2940893f8cd36bd2bc16e31a67",
- "apkSize": 28100866,
+ "apkVersion": 94,
+ "apkVersionName": "3.4.1",
+ "versionCode": 94,
+ "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v94.apk",
+ "apkSha256": "9e4a91cb4c0386b07505c11788c5032977a59ed255c5931b08b1e2f276e2dbfc",
+ "apkSize": 28109058,
  "apkParts": [
   {
-   "path": "hotupdate/apk/v93/part-0.b64",
-   "sha256": "dde009866cd4508f3d6aeaf027189ec05f0f77477379474b812e477472a50552",
+   "path": "hotupdate/apk/v94/part-0.b64",
+   "sha256": "2ebf931bb59e3f85a30bafa82291c174ec479066493e0925011ce000d4c82c36",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v93/part-1.b64",
+   "path": "hotupdate/apk/v94/part-1.b64",
    "sha256": "6f5dae183822409f1ad1af4671e9f9f20965d9f7d19649e6cf1b859076aabb28",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v93/part-2.b64",
+   "path": "hotupdate/apk/v94/part-2.b64",
    "sha256": "bc8424664cddbab150b90027a88a36e7b0af2853cb5b51244b6a7cdbe512da40",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v93/part-3.b64",
+   "path": "hotupdate/apk/v94/part-3.b64",
    "sha256": "2f03b26198d6367844676ebb11a9f437a622a94cecd6596a557960b060d0cdf0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v93/part-4.b64",
+   "path": "hotupdate/apk/v94/part-4.b64",
    "sha256": "c24624eab60b17d1838265d811cab6059cb4c66787667e902ff75719262d9828",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v93/part-5.b64",
+   "path": "hotupdate/apk/v94/part-5.b64",
    "sha256": "f43e3d0ea99e3c6d53103ad56391b8cfb9f23bc47a09f612498e406f712404c6",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v93/part-6.b64",
-   "sha256": "ce26df2efa90f0779e9ceee0cb45444afd4207bd7cd08d1dd908328975e470c0",
-   "size": 2935042
+   "path": "hotupdate/apk/v94/part-6.b64",
+   "sha256": "8598c158efb5b986c3d44793970477ac74925ecae6a616bd7fe5a3ebd0031347",
+   "size": 2943234
   }
  ],
- "notes": "3.4.0：节日限定圣诞帽+通用配饰资源包机制，以后换配饰在线下发不推包",
+ "notes": "3.4.1：管理员可发布安装包并控制是否推送更新内容，用户端双源检查更新",
  "animVersion": 69,
  "animAssets": [],
  "configVersion": 3,
