@@ -1,48 +1,48 @@
 {
- "apkVersion": 87,
- "apkVersionName": "3.3.4",
- "versionCode": 87,
- "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v87.apk",
- "apkSha256": "02674d57c925d5249300acb040e3ac6ce54393115736201c58c446b981df4404",
+ "apkVersion": 88,
+ "apkVersionName": "3.3.5",
+ "versionCode": 88,
+ "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v88.apk",
+ "apkSha256": "9f8eb3cf3ce3b34ce43fc96979c60640f76f0c516974f5e2122976e82b016cee",
  "apkSize": 28068021,
  "apkParts": [
   {
-   "path": "hotupdate/apk/v87/part-0.b64",
-   "sha256": "4fce8a911d17644e2034a147d62d25fad625739a69a802840065804b0eedc5be",
+   "path": "hotupdate/apk/v88/part-0.b64",
+   "sha256": "bc276bdcf7f987afaef0461b4e4c77c5564ecea32694030d7049e734becf3778",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v87/part-1.b64",
+   "path": "hotupdate/apk/v88/part-1.b64",
    "sha256": "6f5dae183822409f1ad1af4671e9f9f20965d9f7d19649e6cf1b859076aabb28",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v87/part-2.b64",
+   "path": "hotupdate/apk/v88/part-2.b64",
    "sha256": "bc8424664cddbab150b90027a88a36e7b0af2853cb5b51244b6a7cdbe512da40",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v87/part-3.b64",
+   "path": "hotupdate/apk/v88/part-3.b64",
    "sha256": "2f03b26198d6367844676ebb11a9f437a622a94cecd6596a557960b060d0cdf0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v87/part-4.b64",
+   "path": "hotupdate/apk/v88/part-4.b64",
    "sha256": "c24624eab60b17d1838265d811cab6059cb4c66787667e902ff75719262d9828",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v87/part-5.b64",
+   "path": "hotupdate/apk/v88/part-5.b64",
    "sha256": "f43e3d0ea99e3c6d53103ad56391b8cfb9f23bc47a09f612498e406f712404c6",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v87/part-6.b64",
-   "sha256": "1dbe94d44d38cc7d5c078e694907d02ef54aa33cf9d110e2675e6c776ddb9a0c",
+   "path": "hotupdate/apk/v88/part-6.b64",
+   "sha256": "275cf7e119a5c4f9191deb51fcdef0a9f09059becb81c3bf6b908e428e31bcae",
    "size": 2902197
   }
  ],
- "notes": "3.3.4：反馈管理合并进主 App，管理员暗号解锁、毛玻璃管理界面，普通用户界面不变",
+ "notes": "3.3.5：修复更新卡发现新版却没有下载按钮，更新卡内直接下载并安装（带进度）",
  "animVersion": 69,
  "animAssets": [],
  "configVersion": 2,
