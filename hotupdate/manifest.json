@@ -1,51 +1,51 @@
 {
- "apkVersion": 91,
- "apkVersionName": "3.3.8",
- "versionCode": 91,
- "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v91.apk",
- "apkSha256": "9d4b1aaf7d21bc6cb2e8d36ed9d6718afd2c610369c35a4938cf213a230a8be8",
- "apkSize": 28072117,
+ "apkVersion": 92,
+ "apkVersionName": "3.3.9",
+ "versionCode": 92,
+ "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v92.apk",
+ "apkSha256": "2f8f7f5a673956dba9af890700c03ff2eb33c482f014f76865fa0ca3054b2b5b",
+ "apkSize": 28100866,
  "apkParts": [
   {
-   "path": "hotupdate/apk/v91/part-0.b64",
-   "sha256": "d7ed7b5296e332c95396c5290ec6cf243a13476019c0ffdff9613e379e728000",
+   "path": "hotupdate/apk/v92/part-0.b64",
+   "sha256": "1e71a09be3a480df13abd043faff804c61c6f08a8a99b8bb36abefc223e6b73f",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v91/part-1.b64",
+   "path": "hotupdate/apk/v92/part-1.b64",
    "sha256": "6f5dae183822409f1ad1af4671e9f9f20965d9f7d19649e6cf1b859076aabb28",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v91/part-2.b64",
+   "path": "hotupdate/apk/v92/part-2.b64",
    "sha256": "bc8424664cddbab150b90027a88a36e7b0af2853cb5b51244b6a7cdbe512da40",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v91/part-3.b64",
+   "path": "hotupdate/apk/v92/part-3.b64",
    "sha256": "2f03b26198d6367844676ebb11a9f437a622a94cecd6596a557960b060d0cdf0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v91/part-4.b64",
+   "path": "hotupdate/apk/v92/part-4.b64",
    "sha256": "c24624eab60b17d1838265d811cab6059cb4c66787667e902ff75719262d9828",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v91/part-5.b64",
+   "path": "hotupdate/apk/v92/part-5.b64",
    "sha256": "f43e3d0ea99e3c6d53103ad56391b8cfb9f23bc47a09f612498e406f712404c6",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v91/part-6.b64",
-   "sha256": "29571efa9373c82f754a0ec7e4379234a066c37c2841bb90c118190c43c3dfbb",
-   "size": 2906293
+   "path": "hotupdate/apk/v92/part-6.b64",
+   "sha256": "4194317e8e5c3614d38eba6d40a38e4a1b8a8dd4319811e14ded1a20e303f5ff",
+   "size": 2935042
   }
  ],
- "notes": "3.3.8：去掉反馈网站跳转，反馈只在应用内提交",
+ "notes": "3.3.9：节日限定圣诞帽，功能页形象切换卡开关，双形象适用",
  "animVersion": 69,
  "animAssets": [],
- "configVersion": 2,
+ "configVersion": 3,
  "config": {
   "buttonPrimaryAlphaTop": 95,
   "buttonPrimaryAlphaBottom": 55,
@@ -148,6 +148,7 @@
     "label": "关闭桌宠",
     "action": "close"
    }
-  ]
+  ],
+  "christmasHatDefault": false
  }
 }
