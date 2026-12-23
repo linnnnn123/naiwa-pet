@@ -1,48 +1,48 @@
 {
- "apkVersion": 95,
- "apkVersionName": "3.4.2",
- "versionCode": 95,
- "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v95.apk",
- "apkSha256": "0981f2ccb096a7742cd7d858c8d3ad251dceb9074b61e15266ad3fc8b7ce21d2",
+ "apkVersion": 96,
+ "apkVersionName": "3.4.3",
+ "versionCode": 96,
+ "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v96.apk",
+ "apkSha256": "4836385767eabc87cc5870f609ac42cb8ab185b42db18ae82041664da0db3359",
  "apkSize": 28109058,
  "apkParts": [
   {
-   "path": "hotupdate/apk/v95/part-0.b64",
-   "sha256": "7b6a11c0069e718a9f26e7a69ed2e7b6cbeafffb361d8f451ff477653fa663a5",
+   "path": "hotupdate/apk/v96/part-0.b64",
+   "sha256": "db158a3537661864b181e6e9f3092c496da2f18a7031858ecbde741ee8508271",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v95/part-1.b64",
+   "path": "hotupdate/apk/v96/part-1.b64",
    "sha256": "6f5dae183822409f1ad1af4671e9f9f20965d9f7d19649e6cf1b859076aabb28",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v95/part-2.b64",
+   "path": "hotupdate/apk/v96/part-2.b64",
    "sha256": "bc8424664cddbab150b90027a88a36e7b0af2853cb5b51244b6a7cdbe512da40",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v95/part-3.b64",
+   "path": "hotupdate/apk/v96/part-3.b64",
    "sha256": "2f03b26198d6367844676ebb11a9f437a622a94cecd6596a557960b060d0cdf0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v95/part-4.b64",
+   "path": "hotupdate/apk/v96/part-4.b64",
    "sha256": "c24624eab60b17d1838265d811cab6059cb4c66787667e902ff75719262d9828",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v95/part-5.b64",
+   "path": "hotupdate/apk/v96/part-5.b64",
    "sha256": "f43e3d0ea99e3c6d53103ad56391b8cfb9f23bc47a09f612498e406f712404c6",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v95/part-6.b64",
-   "sha256": "76f797f0c9389d805025b16f1fac3503227c45087e8046b377cb59e1cba1c3be",
+   "path": "hotupdate/apk/v96/part-6.b64",
+   "sha256": "1ca90c13d7e6e1e1b82b3f3e02469cdf42628286f7811a468ff881289b00d499",
    "size": 2943234
   }
  ],
- "notes": "3.4.2：管理员发布安装包改分片上传，绕过服务器单文件大小限制",
+ "notes": "3.4.3：新包先作草稿，管理员审核后决定是否推送，更新说明可编辑、可开关显示",
  "animVersion": 69,
  "animAssets": [],
  "configVersion": 3,
