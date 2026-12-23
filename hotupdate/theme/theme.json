@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "id": "christmas",
+ "name": "圣诞主题",
+ "greeting": "圣诞快乐 · 雪花飘飘",
+ "defaultOn": true,
+ "bgFile": "theme-bg.webp",
+ "bgPath": "hotupdate/theme/theme-bg-v1.webp.b64",
+ "bgSha256": "1d920a84426e75373ef15985b1ed17951692e4ddbfb18ba1f6bfb87f892a6033",
+ "bgSize": 25592,
+ "bgAlpha": 0.55,
+ "snowFile": "theme-snow.webp",
+ "snowPath": "hotupdate/theme/theme-snow-v1.webp.b64",
+ "snowSha256": "8cc6e28bf36897db619109045c4bc32f4de1aa3661cb2417eec1d744fc783e55",
+ "snowSize": 820,
+ "snowCount": 70,
+ "snowSpeed": 1.0,
+ "colors": {
+  "primaryTop": "#D63A2F",
+  "primaryBottom": "#A8231B",
+  "primaryStroke": "#FFD98A",
+  "cardStroke": "#2E7D4F",
+  "buttonStroke": "#C9A227"
+ }
+}
