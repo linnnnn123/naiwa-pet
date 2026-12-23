@@ -1,48 +1,48 @@
 {
- "apkVersion": 89,
- "apkVersionName": "3.3.6",
- "versionCode": 89,
- "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v89.apk",
- "apkSha256": "91e26f546a76ad73d91afafe8a703479b9b817146a850e7c21d908d03ab18942",
+ "apkVersion": 90,
+ "apkVersionName": "3.3.7",
+ "versionCode": 90,
+ "apkUrl": "https://raw.githubusercontent.com/linnnnn123/naiwa-pet/main/hotupdate/naiwa-pet-anim-v90.apk",
+ "apkSha256": "7ba31afe97cebb10b90897c1ccab3ead0972e6caeccc4808971f5ab0c4889e74",
  "apkSize": 28072117,
  "apkParts": [
   {
-   "path": "hotupdate/apk/v89/part-0.b64",
-   "sha256": "c0094df6b095520f27270556419dd24d6e44548ce1dd887c6bca636cf32b13e0",
+   "path": "hotupdate/apk/v90/part-0.b64",
+   "sha256": "2af2e037a15d9adb85ab3de519d59a92ccfe7f98b6b5b15ad2ff63fda97dc55b",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v89/part-1.b64",
+   "path": "hotupdate/apk/v90/part-1.b64",
    "sha256": "6f5dae183822409f1ad1af4671e9f9f20965d9f7d19649e6cf1b859076aabb28",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v89/part-2.b64",
+   "path": "hotupdate/apk/v90/part-2.b64",
    "sha256": "bc8424664cddbab150b90027a88a36e7b0af2853cb5b51244b6a7cdbe512da40",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v89/part-3.b64",
+   "path": "hotupdate/apk/v90/part-3.b64",
    "sha256": "2f03b26198d6367844676ebb11a9f437a622a94cecd6596a557960b060d0cdf0",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v89/part-4.b64",
+   "path": "hotupdate/apk/v90/part-4.b64",
    "sha256": "c24624eab60b17d1838265d811cab6059cb4c66787667e902ff75719262d9828",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v89/part-5.b64",
+   "path": "hotupdate/apk/v90/part-5.b64",
    "sha256": "f43e3d0ea99e3c6d53103ad56391b8cfb9f23bc47a09f612498e406f712404c6",
    "size": 4194304
   },
   {
-   "path": "hotupdate/apk/v89/part-6.b64",
-   "sha256": "0b1af67ec284fa35b036a69d796ba7dc04a15b4689c1e1931c81778754a5bfce",
+   "path": "hotupdate/apk/v90/part-6.b64",
+   "sha256": "d0ef016cd9f55727e5c349306943de062c503b7a4f15d78cc26f1f1c3ba1b1ee",
    "size": 2906293
   }
  ],
- "notes": "3.3.6：下载新版时通知栏显示进度，下拉任务栏可见；下载完成点通知安装，失败点通知重试",
+ "notes": "3.3.7：管理员解锁后底部新增「管理」页签；反馈确认处理后直接归档，待处理列表不再显示，归档记录单独查看可恢复",
  "animVersion": 69,
  "animAssets": [],
  "configVersion": 2,
