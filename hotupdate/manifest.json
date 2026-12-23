@@ -45,7 +45,7 @@
  "notes": "",
  "animVersion": 69,
  "animAssets": [],
- "configVersion": 3,
+ "configVersion": 4,
  "config": {
   "buttonPrimaryAlphaTop": 95,
   "buttonPrimaryAlphaBottom": 55,
@@ -56,7 +56,7 @@
   "navAlpha": 55,
   "bgTransparencyDefault": 42,
   "fontColorDefault": "#6B4A1F",
-  "feedbackPrimaryUrl": "http://naiwa.atwebpages.com/feedback.php",
+  "feedbackPrimaryUrl": "http://121.43.52.210/feedback.php",
   "feedbackFallbackUrl": "https://formsubmit.co/ajax/linnnnn123321@gmail.com",
   "chatLines": [
    "在呢在呢，今天想聊点啥？",
